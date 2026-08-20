@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/CMakeFiles/bootloader
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/CMakeFiles/bootloader.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/CMakeFiles/bootloader-complete.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

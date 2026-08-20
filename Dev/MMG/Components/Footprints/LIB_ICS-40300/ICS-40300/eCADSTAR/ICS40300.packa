@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "ICS-40300"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2021-11-23-06:59:16)
+    (mountForm default
+        (footprintRef "ICS40300")
+        (spec "System")
+    )
+)

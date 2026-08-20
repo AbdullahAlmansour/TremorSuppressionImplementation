@@ -1,0 +1,6 @@
+-Wno-frame-address
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/specs/picolibc.specs"

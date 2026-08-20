@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-02-09T21:48:59Z",
+        "GenerationSoftware": {
+            "Application": "Fusion Electronics",
+            "Vendor": "Autodesk",
+            "Version": "9.7.0"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.6608,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "HighDensityMMG_SignalConditioning v24"
+        },
+        "Owner": "Abdullah Almansour <abdullah.almansour@ku.edu.kw>",
+        "Size": {
+            "X": 45,
+            "Y": 50
+        }
+    }
+}

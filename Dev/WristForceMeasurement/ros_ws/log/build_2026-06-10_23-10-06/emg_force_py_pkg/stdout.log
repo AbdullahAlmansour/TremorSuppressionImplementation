@@ -1,0 +1,40 @@
+running egg_info
+writing ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/requires.txt
+writing top-level names to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/top_level.txt
+reading manifest file '../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying emg_force_py_pkg/gui_angle_tracking_plotter.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/__init__.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/gui_emg_plotter.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/force_publisher.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/mmg_publisher.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/emg_publisher.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/gui_force_plotter.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/gui_mmg_plotter.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+running install
+running install_lib
+copying /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/gui_force_plotter.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages/emg_force_py_pkg
+copying /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/gui_mmg_plotter.py -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages/emg_force_py_pkg
+byte-compiling /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages/emg_force_py_pkg/gui_force_plotter.py to gui_force_plotter.cpython-311.pyc
+byte-compiling /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages/emg_force_py_pkg/gui_mmg_plotter.py to gui_mmg_plotter.cpython-311.pyc
+running install_data
+copying resource/emg_force_py_pkg -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg
+copying config/angle_trajectory_params.yaml -> /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/config
+running install_egg_info
+removing '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages/emg_force_py_pkg-0.0.0-py3.11.egg-info' (and everything under it)
+Copying ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages/emg_force_py_pkg-0.0.0-py3.11.egg-info
+running install_scripts
+Installing emg_publisher script to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing force_publisher script to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_angle_tracking_plotter script to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_emg_plotter script to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_force_plotter script to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_mmg_plotter script to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing mmg_publisher script to /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/emg_force_py_pkg
+writing list of installed files to '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/install.log'

@@ -1,0 +1,879 @@
+[0.124s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/Users/abdullah/micromamba/envs/ros_humble/bin/colcon', 'build'][0m
+[0.124s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x1033dd050>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x104258a10>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x104258a10>>)[0m
+[0.171s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.171s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.171s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.171s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.171s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.171s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.171s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws'
+[0.171s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.171s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.171s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.171s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.171s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.172s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.172s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.172s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.172s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extensions ['ignore', 'ignore_ament_install']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'ignore'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'ignore_ament_install'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extensions ['colcon_pkg']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'colcon_pkg'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extensions ['colcon_meta']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'colcon_meta'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extensions ['ros']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'ros'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extensions ['cmake', 'python']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'cmake'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'python'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extensions ['python_setup_py']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags) by extension 'python_setup_py'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extensions ['ignore', 'ignore_ament_install']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'ignore'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'ignore_ament_install'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extensions ['colcon_pkg']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'colcon_pkg'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extensions ['colcon_meta']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'colcon_meta'
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extensions ['ros']
+[0.191s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'ros'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extensions ['cmake', 'python']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'cmake'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'python'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extensions ['python_setup_py']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1) by extension 'python_setup_py'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'ignore'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'ignore_ament_install'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extensions ['colcon_pkg']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'colcon_pkg'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extensions ['colcon_meta']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'colcon_meta'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extensions ['ros']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'ros'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extensions ['cmake', 'python']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'cmake'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'python'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extensions ['python_setup_py']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170832) by extension 'python_setup_py'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'ignore'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'ignore_ament_install'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extensions ['colcon_pkg']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'colcon_pkg'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extensions ['colcon_meta']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'colcon_meta'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extensions ['ros']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'ros'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extensions ['cmake', 'python']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'cmake'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'python'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extensions ['python_setup_py']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_170927) by extension 'python_setup_py'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'ignore'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'ignore_ament_install'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extensions ['colcon_pkg']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'colcon_pkg'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extensions ['colcon_meta']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'colcon_meta'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extensions ['ros']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'ros'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extensions ['cmake', 'python']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'cmake'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'python'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extensions ['python_setup_py']
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171209) by extension 'python_setup_py'
+[0.192s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'ignore'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'ignore_ament_install'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extensions ['colcon_pkg']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'colcon_pkg'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extensions ['colcon_meta']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'colcon_meta'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extensions ['ros']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'ros'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extensions ['cmake', 'python']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'cmake'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'python'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extensions ['python_setup_py']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171306) by extension 'python_setup_py'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'ignore'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'ignore_ament_install'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extensions ['colcon_pkg']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'colcon_pkg'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extensions ['colcon_meta']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'colcon_meta'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extensions ['ros']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'ros'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extensions ['cmake', 'python']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'cmake'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'python'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extensions ['python_setup_py']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171547) by extension 'python_setup_py'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'ignore'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'ignore_ament_install'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extensions ['colcon_pkg']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'colcon_pkg'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extensions ['colcon_meta']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'colcon_meta'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extensions ['ros']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'ros'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extensions ['cmake', 'python']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'cmake'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'python'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extensions ['python_setup_py']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171711) by extension 'python_setup_py'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'ignore'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'ignore_ament_install'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extensions ['colcon_pkg']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'colcon_pkg'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extensions ['colcon_meta']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'colcon_meta'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extensions ['ros']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'ros'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extensions ['cmake', 'python']
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'cmake'
+[0.193s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'python'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extensions ['python_setup_py']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_171934) by extension 'python_setup_py'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'ignore'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'ignore_ament_install'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extensions ['colcon_pkg']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'colcon_pkg'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extensions ['colcon_meta']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'colcon_meta'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extensions ['ros']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'ros'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extensions ['cmake', 'python']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'cmake'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'python'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extensions ['python_setup_py']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172055) by extension 'python_setup_py'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'ignore'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'ignore_ament_install'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extensions ['colcon_pkg']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'colcon_pkg'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extensions ['colcon_meta']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'colcon_meta'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extensions ['ros']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'ros'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extensions ['cmake', 'python']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'cmake'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'python'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extensions ['python_setup_py']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172150) by extension 'python_setup_py'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'ignore'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'ignore_ament_install'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extensions ['colcon_pkg']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'colcon_pkg'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extensions ['colcon_meta']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'colcon_meta'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extensions ['ros']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'ros'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extensions ['cmake', 'python']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'cmake'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'python'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extensions ['python_setup_py']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset1/abdullah_stiff_20260407_172444) by extension 'python_setup_py'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'ignore'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'ignore_ament_install'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extensions ['colcon_pkg']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'colcon_pkg'
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extensions ['colcon_meta']
+[0.194s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'colcon_meta'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extensions ['ros']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'ros'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extensions ['cmake', 'python']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'cmake'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'python'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extensions ['python_setup_py']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2) by extension 'python_setup_py'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'ignore'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'ignore_ament_install'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extensions ['colcon_pkg']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'colcon_pkg'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extensions ['colcon_meta']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'colcon_meta'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extensions ['ros']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'ros'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extensions ['cmake', 'python']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'cmake'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'python'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extensions ['python_setup_py']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185101) by extension 'python_setup_py'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'ignore'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'ignore_ament_install'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extensions ['colcon_pkg']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'colcon_pkg'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extensions ['colcon_meta']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'colcon_meta'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extensions ['ros']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'ros'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extensions ['cmake', 'python']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'cmake'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'python'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extensions ['python_setup_py']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185242) by extension 'python_setup_py'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'ignore'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'ignore_ament_install'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extensions ['colcon_pkg']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'colcon_pkg'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extensions ['colcon_meta']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'colcon_meta'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extensions ['ros']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'ros'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extensions ['cmake', 'python']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'cmake'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'python'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extensions ['python_setup_py']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185409) by extension 'python_setup_py'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'ignore'
+[0.195s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'ignore_ament_install'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extensions ['colcon_pkg']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'colcon_pkg'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extensions ['colcon_meta']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'colcon_meta'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extensions ['ros']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'ros'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extensions ['cmake', 'python']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'cmake'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'python'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extensions ['python_setup_py']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185610) by extension 'python_setup_py'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'ignore'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'ignore_ament_install'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extensions ['colcon_pkg']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'colcon_pkg'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extensions ['colcon_meta']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'colcon_meta'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extensions ['ros']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'ros'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extensions ['cmake', 'python']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'cmake'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'python'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extensions ['python_setup_py']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_185828) by extension 'python_setup_py'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'ignore'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'ignore_ament_install'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extensions ['colcon_pkg']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'colcon_pkg'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extensions ['colcon_meta']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'colcon_meta'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extensions ['ros']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'ros'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extensions ['cmake', 'python']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'cmake'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'python'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extensions ['python_setup_py']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190210) by extension 'python_setup_py'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'ignore'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'ignore_ament_install'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extensions ['colcon_pkg']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'colcon_pkg'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extensions ['colcon_meta']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'colcon_meta'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extensions ['ros']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'ros'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extensions ['cmake', 'python']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'cmake'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'python'
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extensions ['python_setup_py']
+[0.196s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190327) by extension 'python_setup_py'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'ignore'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'ignore_ament_install'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extensions ['colcon_pkg']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'colcon_pkg'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extensions ['colcon_meta']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'colcon_meta'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extensions ['ros']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'ros'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extensions ['cmake', 'python']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'cmake'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'python'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extensions ['python_setup_py']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190508) by extension 'python_setup_py'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'ignore'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'ignore_ament_install'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extensions ['colcon_pkg']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'colcon_pkg'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extensions ['colcon_meta']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'colcon_meta'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extensions ['ros']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'ros'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extensions ['cmake', 'python']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'cmake'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'python'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extensions ['python_setup_py']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190648) by extension 'python_setup_py'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'ignore'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'ignore_ament_install'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extensions ['colcon_pkg']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'colcon_pkg'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extensions ['colcon_meta']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'colcon_meta'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extensions ['ros']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'ros'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extensions ['cmake', 'python']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'cmake'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'python'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extensions ['python_setup_py']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/EMG_Dataset2/abdullahEMG_20260620_190823) by extension 'python_setup_py'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'ignore'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'ignore_ament_install'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extensions ['colcon_pkg']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'colcon_pkg'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extensions ['colcon_meta']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'colcon_meta'
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extensions ['ros']
+[0.197s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'ros'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extensions ['cmake', 'python']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'cmake'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'python'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extensions ['python_setup_py']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1) by extension 'python_setup_py'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'ignore'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'ignore_ament_install'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extensions ['colcon_pkg']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'colcon_pkg'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extensions ['colcon_meta']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'colcon_meta'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extensions ['ros']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'ros'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extensions ['cmake', 'python']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'cmake'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'python'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extensions ['python_setup_py']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101250) by extension 'python_setup_py'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'ignore'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'ignore_ament_install'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extensions ['colcon_pkg']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'colcon_pkg'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extensions ['colcon_meta']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'colcon_meta'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extensions ['ros']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'ros'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extensions ['cmake', 'python']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'cmake'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'python'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extensions ['python_setup_py']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101414) by extension 'python_setup_py'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'ignore'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'ignore_ament_install'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extensions ['colcon_pkg']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'colcon_pkg'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extensions ['colcon_meta']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'colcon_meta'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extensions ['ros']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'ros'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extensions ['cmake', 'python']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'cmake'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'python'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extensions ['python_setup_py']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset1/abdullah_20260611_101603) by extension 'python_setup_py'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'ignore'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'ignore_ament_install'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extensions ['colcon_pkg']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'colcon_pkg'
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extensions ['colcon_meta']
+[0.198s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'colcon_meta'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extensions ['ros']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'ros'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extensions ['cmake', 'python']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'cmake'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'python'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extensions ['python_setup_py']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2) by extension 'python_setup_py'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'ignore'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'ignore_ament_install'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extensions ['colcon_pkg']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'colcon_pkg'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extensions ['colcon_meta']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'colcon_meta'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extensions ['ros']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'ros'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extensions ['cmake', 'python']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'cmake'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'python'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extensions ['python_setup_py']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200515) by extension 'python_setup_py'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'ignore'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'ignore_ament_install'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extensions ['colcon_pkg']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'colcon_pkg'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extensions ['colcon_meta']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'colcon_meta'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extensions ['ros']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'ros'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extensions ['cmake', 'python']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'cmake'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'python'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extensions ['python_setup_py']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200636) by extension 'python_setup_py'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'ignore'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'ignore_ament_install'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extensions ['colcon_pkg']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'colcon_pkg'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extensions ['colcon_meta']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'colcon_meta'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extensions ['ros']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'ros'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extensions ['cmake', 'python']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'cmake'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'python'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extensions ['python_setup_py']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_200833) by extension 'python_setup_py'
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'ignore'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'ignore_ament_install'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extensions ['colcon_pkg']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'colcon_pkg'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extensions ['colcon_meta']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'colcon_meta'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extensions ['ros']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'ros'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extensions ['cmake', 'python']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'cmake'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'python'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extensions ['python_setup_py']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201013) by extension 'python_setup_py'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'ignore'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'ignore_ament_install'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extensions ['colcon_pkg']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'colcon_pkg'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extensions ['colcon_meta']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'colcon_meta'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extensions ['ros']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'ros'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extensions ['cmake', 'python']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'cmake'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'python'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extensions ['python_setup_py']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201246) by extension 'python_setup_py'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'ignore'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'ignore_ament_install'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extensions ['colcon_pkg']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'colcon_pkg'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extensions ['colcon_meta']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'colcon_meta'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extensions ['ros']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'ros'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extensions ['cmake', 'python']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'cmake'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'python'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extensions ['python_setup_py']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201410) by extension 'python_setup_py'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'ignore'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'ignore_ament_install'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extensions ['colcon_pkg']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'colcon_pkg'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extensions ['colcon_meta']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'colcon_meta'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extensions ['ros']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'ros'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extensions ['cmake', 'python']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'cmake'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'python'
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extensions ['python_setup_py']
+[0.200s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201609) by extension 'python_setup_py'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'ignore'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'ignore_ament_install'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extensions ['colcon_pkg']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'colcon_pkg'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extensions ['colcon_meta']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'colcon_meta'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extensions ['ros']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'ros'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extensions ['cmake', 'python']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'cmake'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'python'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extensions ['python_setup_py']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201707) by extension 'python_setup_py'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'ignore'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'ignore_ament_install'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extensions ['colcon_pkg']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'colcon_pkg'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extensions ['colcon_meta']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'colcon_meta'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extensions ['ros']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'ros'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extensions ['cmake', 'python']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'cmake'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'python'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extensions ['python_setup_py']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201823) by extension 'python_setup_py'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'ignore'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'ignore_ament_install'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extensions ['colcon_pkg']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'colcon_pkg'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extensions ['colcon_meta']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'colcon_meta'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extensions ['ros']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'ros'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extensions ['cmake', 'python']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'cmake'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'python'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extensions ['python_setup_py']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_201941) by extension 'python_setup_py'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'ignore'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'ignore_ament_install'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extensions ['colcon_pkg']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'colcon_pkg'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extensions ['colcon_meta']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'colcon_meta'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extensions ['ros']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'ros'
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extensions ['cmake', 'python']
+[0.201s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'cmake'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'python'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extensions ['python_setup_py']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202106) by extension 'python_setup_py'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'ignore'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'ignore_ament_install'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extensions ['colcon_pkg']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'colcon_pkg'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extensions ['colcon_meta']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'colcon_meta'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extensions ['ros']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'ros'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extensions ['cmake', 'python']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'cmake'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'python'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extensions ['python_setup_py']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202221) by extension 'python_setup_py'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'ignore'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'ignore_ament_install'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extensions ['colcon_pkg']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'colcon_pkg'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extensions ['colcon_meta']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'colcon_meta'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extensions ['ros']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'ros'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extensions ['cmake', 'python']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'cmake'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'python'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extensions ['python_setup_py']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202327) by extension 'python_setup_py'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'ignore'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'ignore_ament_install'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extensions ['colcon_pkg']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'colcon_pkg'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extensions ['colcon_meta']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'colcon_meta'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extensions ['ros']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'ros'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extensions ['cmake', 'python']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'cmake'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'python'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extensions ['python_setup_py']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202433) by extension 'python_setup_py'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'ignore'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'ignore_ament_install'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extensions ['colcon_pkg']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'colcon_pkg'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extensions ['colcon_meta']
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'colcon_meta'
+[0.202s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extensions ['ros']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'ros'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extensions ['cmake', 'python']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'cmake'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'python'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extensions ['python_setup_py']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202550) by extension 'python_setup_py'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'ignore'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'ignore_ament_install'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extensions ['colcon_pkg']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'colcon_pkg'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extensions ['colcon_meta']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'colcon_meta'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extensions ['ros']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'ros'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extensions ['cmake', 'python']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'cmake'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'python'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extensions ['python_setup_py']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(bags/MMG_Dataset2/abdullahMMG_20260617_202710) by extension 'python_setup_py'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.203s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extension 'ignore'
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extension 'ignore_ament_install'
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extensions ['colcon_pkg']
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extension 'colcon_pkg'
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extensions ['colcon_meta']
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extension 'colcon_meta'
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extensions ['ros']
+[0.204s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/emg_force_py_pkg) by extension 'ros'
+[0.205s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/emg_force_py_pkg' with type 'ros.ament_python' and name 'emg_force_py_pkg'[0m
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extension 'ignore'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extension 'ignore_ament_install'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extensions ['colcon_pkg']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extension 'colcon_pkg'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extensions ['colcon_meta']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extension 'colcon_meta'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extensions ['ros']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/experiment_launcher) by extension 'ros'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/experiment_launcher' with type 'ros.ament_cmake' and name 'experiment_launcher'[0m
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extension 'ignore'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extension 'ignore_ament_install'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extensions ['colcon_pkg']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extension 'colcon_pkg'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extensions ['colcon_meta']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extension 'colcon_meta'
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extensions ['ros']
+[0.206s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/interfaces) by extension 'ros'
+[0.207s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/interfaces' with type 'ros.ament_cmake' and name 'interfaces'[0m
+[0.207s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.207s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.207s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.207s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.207s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'cmake_target' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'emg_force_py_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'emg_force_py_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg', 'merge_install': False, 'path': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/emg_force_py_pkg', 'symlink_install': False, 'test_result_base': None}[0m
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'cmake_target' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces', 'merge_install': False, 'path': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/interfaces', 'symlink_install': False, 'test_result_base': None}[0m
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'cmake_target' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'experiment_launcher' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'experiment_launcher' with the following arguments: {'ament_cmake_args': None, 'build_base': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher', 'merge_install': False, 'path': '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/experiment_launcher', 'symlink_install': False, 'test_result_base': None}[0m
+[0.218s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.218s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.219s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/emg_force_py_pkg' with build type 'ament_python'
+[0.219s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('emg_force_py_pkg', 'ament_prefix_path')
+[0.221s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.221s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/hook/ament_prefix_path.ps1'
+[0.222s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/hook/ament_prefix_path.dsv'
+[0.222s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/hook/ament_prefix_path.sh'
+[0.223s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.223s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.229s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/interfaces' with build type 'ament_cmake'
+[0.229s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/interfaces'
+[0.229s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.229s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.357s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/emg_force_py_pkg'
+[0.357s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.357s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.365s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --build /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces -- -j12 -l12[0m
+[0.613s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/emg_force_py_pkg': CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/prefix_override:/Users/abdullah/micromamba/envs/ros_humble/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/emg_force_py_pkg build --build-base /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build install --record /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/install.log --single-version-externally-managed install_data[0m
+[0.851s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --build /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces -- -j12 -l12[0m
+[0.871s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --install /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces[0m
+[0.872s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/emg_force_py_pkg' returned '0': CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/prefix_override:/Users/abdullah/micromamba/envs/ros_humble/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/python3.11 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/emg_force_py_pkg build --build-base /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/build install --record /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/emg_force_py_pkg/install.log --single-version-externally-managed install_data[0m
+[0.875s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg' for CMake module files
+[0.875s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg' for CMake config files
+[0.876s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib'
+[0.876s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/bin'
+[0.876s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/pkgconfig/emg_force_py_pkg.pc'
+[0.876s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages'
+[0.876s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('emg_force_py_pkg', 'pythonpath')
+[0.876s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/hook/pythonpath.ps1'
+[0.876s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/hook/pythonpath.dsv'
+[0.877s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/hook/pythonpath.sh'
+[0.877s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/bin'
+[0.877s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(emg_force_py_pkg)
+[0.877s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/package.ps1'
+[0.878s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/package.dsv'
+[0.878s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/package.sh'
+[0.879s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/package.bash'
+[0.880s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/emg_force_py_pkg/package.zsh'
+[0.881s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/share/colcon-core/packages/emg_force_py_pkg)
+[0.881s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/experiment_launcher' with build type 'ament_cmake'
+[0.882s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/experiment_launcher'
+[0.882s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.882s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.897s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher': AMENT_PREFIX_PATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher:/Users/abdullah/micromamba/envs/ros_humble CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/python3.11/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python311/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python3.11/site-packages SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --build /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher -- -j12 -l12[0m
+[0.955s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher' returned '0': AMENT_PREFIX_PATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher:/Users/abdullah/micromamba/envs/ros_humble CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/python3.11/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python311/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python3.11/site-packages SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --build /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher -- -j12 -l12[0m
+[0.957s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher': AMENT_PREFIX_PATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher:/Users/abdullah/micromamba/envs/ros_humble CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/python3.11/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python311/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python3.11/site-packages SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --install /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher[0m
+[0.972s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(experiment_launcher)
+[0.972s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher' for CMake module files
+[0.972s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher' returned '0': AMENT_PREFIX_PATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher:/Users/abdullah/micromamba/envs/ros_humble CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) PYTHONPATH=/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg/lib/python3.11/site-packages:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/python3.11/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python311/site-packages:/Users/abdullah/micromamba/envs/ros_humble/lib/python3.11/site-packages SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --install /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/experiment_launcher[0m
+[0.973s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher' for CMake config files
+[0.973s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('experiment_launcher', 'cmake_prefix_path')
+[0.973s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/hook/cmake_prefix_path.ps1'
+[0.974s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/hook/cmake_prefix_path.dsv'
+[0.974s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/hook/cmake_prefix_path.sh'
+[0.975s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/lib'
+[0.975s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/bin'
+[0.975s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/lib/pkgconfig/experiment_launcher.pc'
+[0.975s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/lib/python3.11/site-packages'
+[0.975s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/bin'
+[0.975s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.ps1'
+[0.975s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.dsv'
+[0.976s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.sh'
+[0.976s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.bash'
+[0.976s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.zsh'
+[0.976s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/colcon-core/packages/experiment_launcher)
+[0.977s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(experiment_launcher)
+[0.977s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher' for CMake module files
+[0.977s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher' for CMake config files
+[0.977s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('experiment_launcher', 'cmake_prefix_path')
+[0.978s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/hook/cmake_prefix_path.ps1'
+[0.978s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/hook/cmake_prefix_path.dsv'
+[0.978s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/hook/cmake_prefix_path.sh'
+[0.978s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/lib'
+[0.978s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/bin'
+[0.978s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/lib/pkgconfig/experiment_launcher.pc'
+[0.978s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/lib/python3.11/site-packages'
+[0.979s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/bin'
+[0.979s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.ps1'
+[0.979s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.dsv'
+[0.979s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.sh'
+[0.979s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.bash'
+[0.980s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/experiment_launcher/package.zsh'
+[0.980s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/experiment_launcher/share/colcon-core/packages/experiment_launcher)
+[1.047s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(interfaces)
+[1.047s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces' for CMake module files
+[1.047s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/emg_force_py_pkg:/Users/abdullah/micromamba/envs/ros_humble CONDA_PROMPT_MODIFIER=(ros_humble) SHLVL=2 _=/usr/bin/env __CF_USER_TEXT_ENCODING=0x1F5:0x0:0x0 /Users/abdullah/micromamba/envs/ros_humble/bin/cmake --install /Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/build/interfaces[0m
+[1.048s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces' for CMake config files
+[1.049s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('interfaces', 'cmake_prefix_path')
+[1.049s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[1.049s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[1.050s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[1.050s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib'
+[1.050s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('interfaces', 'dyld_library_path')
+[1.050s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/dyld_library_path.ps1'
+[1.050s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/dyld_library_path.dsv'
+[1.051s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/dyld_library_path.sh'
+[1.051s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/bin'
+[1.051s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/pkgconfig/interfaces.pc'
+[1.051s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/python3.11/site-packages'
+[1.051s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('interfaces', 'pythonpath')
+[1.051s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/pythonpath.ps1'
+[1.051s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/pythonpath.dsv'
+[1.051s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/pythonpath.sh'
+[1.052s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/bin'
+[1.052s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.ps1'
+[1.052s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.dsv'
+[1.053s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.sh'
+[1.053s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.bash'
+[1.053s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.zsh'
+[1.053s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/colcon-core/packages/interfaces)
+[1.054s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(interfaces)
+[1.054s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces' for CMake module files
+[1.054s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces' for CMake config files
+[1.055s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('interfaces', 'cmake_prefix_path')
+[1.055s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[1.055s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[1.056s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[1.056s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib'
+[1.056s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('interfaces', 'dyld_library_path')
+[1.056s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/dyld_library_path.ps1'
+[1.056s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/dyld_library_path.dsv'
+[1.056s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/dyld_library_path.sh'
+[1.057s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/bin'
+[1.057s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/pkgconfig/interfaces.pc'
+[1.057s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/lib/python3.11/site-packages'
+[1.057s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('interfaces', 'pythonpath')
+[1.057s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/pythonpath.ps1'
+[1.057s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/pythonpath.dsv'
+[1.057s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/hook/pythonpath.sh'
+[1.057s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/bin'
+[1.058s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.ps1'
+[1.058s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.dsv'
+[1.058s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.sh'
+[1.058s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.bash'
+[1.059s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/interfaces/package.zsh'
+[1.059s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/interfaces/share/colcon-core/packages/interfaces)
+[1.059s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[1.059s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[1.059s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[1.059s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[1.060s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[1.060s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/local_setup.ps1'
+[1.061s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/_local_setup_util_ps1.py'
+[1.062s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/setup.ps1'
+[1.063s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/local_setup.sh'
+[1.063s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/_local_setup_util_sh.py'
+[1.064s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/setup.sh'
+[1.065s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/local_setup.bash'
+[1.065s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/setup.bash'
+[1.066s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/local_setup.zsh'
+[1.067s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/install/setup.zsh'

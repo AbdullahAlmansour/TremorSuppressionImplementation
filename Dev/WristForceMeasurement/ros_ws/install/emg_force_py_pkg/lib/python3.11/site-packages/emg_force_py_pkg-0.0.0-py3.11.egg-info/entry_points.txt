@@ -1,0 +1,8 @@
+[console_scripts]
+emg_publisher = emg_force_py_pkg.emg_publisher:main
+force_publisher = emg_force_py_pkg.force_publisher:main
+gui_angle_tracking_plotter = emg_force_py_pkg.gui_angle_tracking_plotter:main
+gui_emg_plotter = emg_force_py_pkg.gui_emg_plotter:main
+gui_force_plotter = emg_force_py_pkg.gui_force_plotter:main
+gui_mmg_plotter = emg_force_py_pkg.gui_mmg_plotter:main
+mmg_publisher = emg_force_py_pkg.mmg_publisher:main

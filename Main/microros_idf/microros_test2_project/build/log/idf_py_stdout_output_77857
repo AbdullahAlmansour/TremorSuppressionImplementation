@@ -1,0 +1,8 @@
+Command: ninja all
+[1/4] cd /home/abdullah/Desktop/Implementation/Main/microros_idf/microros_test2_project/build && /home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/abdullah/espressif/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/abdullah/Desktop/Implementation/Main/microros_idf/microros_test2_project/build/partition_table/partition-table.bin /home/abdullah/Desktop/Implementation/Main/microros_idf/microros_test2_project/build/microros_test2_project.bin
+microros_test2_project.bin binary size 0x21b50 bytes. Smallest app partition is 0x100000 bytes. 0xde4b0 bytes (87%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cd /home/abdullah/Desktop/Implementation/Main/microros_idf/microros_test2_project/build/bootloader && /home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/abdullah/espressif/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/abdullah/Desktop/Implementation/Main/microros_idf/microros_test2_project/build/bootloader/bootloader.bin
+Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
+[3/4] No install step for 'bootloader'
+[4/4] Completed 'bootloader'

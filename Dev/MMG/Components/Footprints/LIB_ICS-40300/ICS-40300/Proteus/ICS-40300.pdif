@@ -1,0 +1,135 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "ICS-40300"
+   (description "MEMS Microphones High SPL Analog Microphone with Extended Low Frequency Response")
+   (family "ANA")
+   (package "ICS40300")
+   (attribute "Datasheet Link" "https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/ds-ics-40300-00-v1.1.pdf")
+   (attribute "Geometry.Height" "3.6mm")
+   (attribute "Mouser Part Number" "410-ICS-40300")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TDK-InvenSense/ICS-40300?qs=u4fy%2FsgLU9P9rH13oISwjw%3D%3D")
+   (attribute "Manufacturer_Name" "TDK")
+   (attribute "Manufacturer_Part_Number" "ICS-40300")
+   (gate
+    (symbol "ICS-40300")
+    (pin "OUTPUT" 1 PS)
+    (pin "GND_1" 2 PS)
+    (pin "GND_2" 3 PS)
+    (pin "GND_3" 4 PS)
+    (pin "VDD" 5 PS)
+    (pin "GND_4" 6 PS)
+   )
+  )
+  (symbol "ICS-40300"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 1100 100) (pt 1100 -300) (pt 200 -300) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1300 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "ICS40300"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.36 -1.88)
+      (pt 2.36 -1.88)
+      (pt 2.36 1.88)
+      (pt -2.36 1.88)
+      (pt -2.36 -1.88))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -3.36 -2.88)
+      (pt 3.36 -2.88)
+      (pt 3.36 2.88)
+      (pt -3.36 2.88)
+      (pt -3.36 -2.88))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -1.68 -2.5)
+      (arc (pt -1.680 -2.500) (pt -1.730 -2.500) (pt -1.630 -2.400) (start 180.0) (sweep -90.0))
+      (pt -1.68 -2.4)
+      (arc (pt -1.680 -2.400) (pt -1.730 -2.500) (pt -1.630 -2.400) (start 180.0) (sweep 90.0))
+      (pt -1.68 -2.5)
+      (arc (pt -1.680 -2.500) (pt -1.730 -2.500) (pt -1.630 -2.400) (start 180.0) (sweep -90.0))
+      (pt -1.68 -2.4))))
+   (leg 1 (pt -1.680 -1.200) (padstack 0))
+   (leg 2 (pt 1.730 -1.270) (padstack 2))
+   (leg 3 (pt 0.940 0.000) (padstack 3))
+   (leg 4 (pt 1.730 1.270) (padstack 4))
+   (leg 5 (pt -1.680 1.200) (padstack 0))
+   (leg 6 (pt -1.680 0.000) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (round 0.900))
+   )
+   (padstack 2
+    (plated false)
+    (pad (layer TCOP) (round 0.700))
+   )
+   (padstack 3
+    (hole 1.1)
+    (plated true)
+    (pad (layer TCOP) (round 1.680))
+    (pad (layer INNER) (round 1.680))
+    (pad (layer BCOP) (round 1.680))
+   )
+   (padstack 4
+    (plated false)
+    (pad (layer TCOP) (round 0.700))
+   )
+   (model "ICS-40300.stp"
+    (euler 90 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

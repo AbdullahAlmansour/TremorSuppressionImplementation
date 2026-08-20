@@ -1,0 +1,11 @@
+gui_angle_tracking_plotter:
+  ros__parameters:
+    Freq_chirp_on: False
+    Freq_min: 1.0
+    Freq_max: 3.0
+    Freq_steps: 6
+
+    Amplitude_chirp_on: True
+    Amplitude_min: 10.0
+    Amplitude_max: 90.0
+    Amplitude_steps: 20

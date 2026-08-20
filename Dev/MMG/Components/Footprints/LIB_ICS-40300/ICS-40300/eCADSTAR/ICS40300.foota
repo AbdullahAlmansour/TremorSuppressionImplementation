@@ -1,0 +1,449 @@
+(ftf
+  (header
+    (version 2.0)
+    (unit DBUNIT)
+  )
+  (TechnologyContainer
+    (technology SamacSys_Footprint
+      (footprintLayer
+        (layer Top (type CONDUCTIVE))
+        (layer Inner (type CONDUCTIVE))
+        (layer Bottom (type CONDUCTIVE))
+        (layer Silk-Top (type SYMBOLMARK))
+        (layer Silk-Bottom (type SYMBOLMARK))
+        (layer Resist-Top (type SOLDERRESIST))
+        (layer Resist-Bottom (type SOLDERRESIST))
+        (layer MetalMask-Top (type METALMASK))
+        (layer MetalMask-Bottom (type METALMASK))
+        (layer CompArea-Top (type COMPAREA))
+        (layer CompArea-Bottom (type COMPAREA))
+        (layer Top_Assembly (type SYMBOLMARK))
+        (layer Bottom_Assembly (type SYMBOLMARK))
+        (layer Hole (type HOLE))
+      )
+    )
+  )
+  (footprintContainer
+    (commonParameters
+      (dimensionParameters
+        (arrowLength 100000)
+        (arrowAngle 15.000000)
+        (dotDiameter 100000)
+        (textFrameOffset 100000)
+        (arrowOffset 100000)
+        (dimAssistOffset 100000)
+        (dimLineWidth 10000)
+        (drawTextFrame NO)
+        (textFrameRange ALL)
+        (textClip YES)
+        (standard JIS)
+      )
+    )
+    (padstackGroups
+      (padstackGroup default)
+    )
+    (pads
+      (pad c90
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (photo FLASH)
+        (panelUse NO)
+        (propertyI padShape 2)
+        (propertyI diameter 90000)
+        (propertyI originXOffset 0)
+        (propertyI originYOffset 0)
+      )
+      (pad c70
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (photo FLASH)
+        (panelUse NO)
+        (propertyI padShape 2)
+        (propertyI diameter 70000)
+        (propertyI originXOffset 0)
+        (propertyI originYOffset 0)
+      )
+      (pad c168
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (photo FLASH)
+        (panelUse NO)
+        (propertyI padShape 2)
+        (propertyI diameter 168000)
+        (propertyI originXOffset 0)
+        (propertyI originYOffset 0)
+      )
+    ); End of pads
+    (padstacks
+      (padstack c90
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (type NONPLATED)
+        (throughMode NONTHROUGH)
+        (panelUse NO)
+        (padSet (footLayer Top)
+          (connect (pad c90))
+          (noconnect (pad c90))
+        )
+        (padSet (footLayer MetalMask-Top)
+          (connect (pad c90))
+        )
+        (padSet (footLayer Resist-Top)
+          (connect (pad c90))
+        )
+      )
+      (padstack c70
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (type NONPLATED)
+        (throughMode NONTHROUGH)
+        (panelUse NO)
+        (padSet (footLayer Top)
+          (connect (pad c70))
+          (noconnect (pad c70))
+        )
+        (padSet (footLayer MetalMask-Top)
+          (connect (pad c70))
+        )
+        (padSet (footLayer Resist-Top)
+          (connect (pad c70))
+        )
+      )
+      (padstack c168h110
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (type PLATED)
+        (throughMode THROUGH)
+        (panelUse NO)
+        (Hole (footLayer Hole)
+          (geometry
+            (circle 55000
+              (pt 0 0)
+            )
+          )
+        )
+        (padSet (footLayer Resist-Top)
+          (connect (pad c168))
+        )
+        (padSet (footLayer Resist-Bottom)
+          (connect (pad c168))
+        )
+        (padSet (footLayer Top)
+          (connect (pad c168))
+          (noconnect (pad c168))
+        )
+        (padSet (footLayer Inner)
+          (clearance (pad c168))
+          (connect (pad c168))
+          (noconnect (pad c168))
+        )
+        (padSet (footLayer Bottom)
+          (connect (pad c168))
+          (noconnect (pad c168))
+        )
+      )
+    ); End of padstacks
+    (footprints
+      (footprint "ICS40300"
+        (polarity YES)
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (utime 2021-11-23-06:59:16)
+        (panelUse NO)
+        (heelprint
+          (layout
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -236000 -188000
+                        (width 10000)
+                      )
+                      (pt 236000 -188000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt 236000 -188000
+                        (width 10000)
+                      )
+                      (pt 236000 188000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt 236000 188000
+                        (width 10000)
+                      )
+                      (pt -236000 188000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -236000 188000
+                        (width 10000)
+                      )
+                      (pt -236000 -188000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer CompArea-Top)
+              (area
+                (geometry
+                  (surface
+                    (outlineWidth 0)
+                    (fillWidth 0)
+                    (fillAngle 0.000000)
+                    (vertex
+                    (pt 336000 -288000)
+                    (pt 336000 288000)
+                    (pt -336000 288000)
+                    (pt -336000 -288000)
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -168000 -250000
+                        (width 20000)
+                      )
+                      (pt -168000 -250000
+                        (width 20000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (arc CCW
+                        (r 5000)
+                        (begin
+                          (pt -168000 -250000
+                            (width 20000)
+                          )
+                        )
+                        (center 0 1073741824)
+                        (end
+                          (pt -168000 -240000
+                            (width 20000)
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -168000 -240000
+                        (width 20000)
+                      )
+                      (pt -168000 -240000
+                        (width 20000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (arc CCW
+                        (r 5000)
+                        (begin
+                          (pt -168000 -240000
+                            (width 20000)
+                          )
+                        )
+                        (center 0 -1073741824)
+                        (end
+                          (pt -168000 -250000
+                            (width 20000)
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -168000 -250000
+                        (width 20000)
+                      )
+                      (pt -168000 -250000
+                        (width 20000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (arc CCW
+                        (r 5000)
+                        (begin
+                          (pt -168000 -250000
+                            (width 20000)
+                          )
+                        )
+                        (center 0 1073741824)
+                        (end
+                          (pt -168000 -240000
+                            (width 20000)
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              )
+            )
+           ); End of layout
+         ); End of heelprint
+         (toeprint
+          (pin 1
+            (pt -168000 -120000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -168000 -120000)
+                  (angle 90)
+                  (padstackGroup default (padstack c90))
+                )
+              )
+            )
+          )
+          (pin 2
+            (pt 173000 -127000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 173000 -127000)
+                  (angle 90)
+                  (padstackGroup default (padstack c70))
+                )
+              )
+            )
+          )
+          (pin 3
+            (pt 94000 0)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 94000 0)
+                  (angle 90)
+                  (padstackGroup default (padstack c168h110))
+                )
+              )
+            )
+          )
+          (pin 4
+            (pt 173000 127000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 173000 127000)
+                  (angle 90)
+                  (padstackGroup default (padstack c70))
+                )
+              )
+            )
+          )
+          (pin 5
+            (pt -168000 120000)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -168000 120000)
+                  (angle 90)
+                  (padstackGroup default (padstack c90))
+                )
+              )
+            )
+          )
+          (pin 6
+            (pt -168000 0)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -168000 0)
+                  (angle 90)
+                  (padstackGroup default (padstack c90))
+                )
+              )
+            )
+          )
+        ); End of toeprint
+        (propertyS accurateShape ICS-40300.stp)
+      ); End of footprint
+    ); End of footprints
+  );  End of footprintContainer
+); End of ftf
+

@@ -1,0 +1,62 @@
+running egg_info
+creating ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info
+writing ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/requires.txt
+writing top-level names to ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/top_level.txt
+writing manifest file '../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/SOURCES.txt'
+reading manifest file '../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build
+creating /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib
+creating /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/gui_emg_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/gui_mmg_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/__init__.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/gui_force_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/gui_angle_tracking_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/force_publisher.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/emg_publisher.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+copying emg_force_py_pkg/mmg_publisher.py -> /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg
+running install
+running install_lib
+creating /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/gui_emg_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/gui_mmg_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/__init__.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/gui_force_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/gui_angle_tracking_plotter.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/force_publisher.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/emg_publisher.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+copying /home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/build/lib/emg_force_py_pkg/mmg_publisher.py -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/gui_emg_plotter.py to gui_emg_plotter.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/gui_mmg_plotter.py to gui_mmg_plotter.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/gui_force_plotter.py to gui_force_plotter.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/gui_angle_tracking_plotter.py to gui_angle_tracking_plotter.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/force_publisher.py to force_publisher.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/emg_publisher.py to emg_publisher.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg/mmg_publisher.py to mmg_publisher.cpython-312.pyc
+running install_data
+creating /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/ament_index
+creating /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/ament_index/resource_index
+creating /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/ament_index/resource_index/packages
+copying resource/emg_force_py_pkg -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/emg_force_py_pkg
+creating /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/emg_force_py_pkg/launch
+creating /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/emg_force_py_pkg/config
+copying config/angle_trajectory_params.yaml -> /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/share/emg_force_py_pkg/config
+running install_egg_info
+Copying ../../build/emg_force_py_pkg/emg_force_py_pkg.egg-info to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/python3.12/site-packages/emg_force_py_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing emg_publisher script to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing force_publisher script to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_angle_tracking_plotter script to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_emg_plotter script to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_force_plotter script to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing gui_mmg_plotter script to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/emg_force_py_pkg
+Installing mmg_publisher script to /home/abdullah/Desktop/Implementation/ROS_WS/install/emg_force_py_pkg/lib/emg_force_py_pkg
+writing list of installed files to '/home/abdullah/Desktop/Implementation/ROS_WS/build/emg_force_py_pkg/install.log'

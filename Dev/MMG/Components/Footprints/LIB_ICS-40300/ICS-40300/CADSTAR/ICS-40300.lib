@@ -1,0 +1,16 @@
+.ICS-40300 :1 ;MEMS Microphones High SPL Analog Microphone with Extended Low Frequency Response
+ICS40300
+*STM IC
+*NGS
+*PLB 1="OUTPUT" 2="GND_1" 3="GND_2" 4="GND_3" 5="VDD" 6="GND_4"
+*MXP 6
+*DFN ICS-40300
+~!Mouser Part Number (410-ICS-40300)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/TDK-InvenSense/ICS-40300?qs=u4fy%2FsgLU9P9rH13oISwjw%3D%3D)
+~!Manufacturer_Name (TDK)
+~!Manufacturer_Part_Number (ICS-40300)
+~!Link Datasheet (https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/ds-ics-40300-00-v1.1.pdf)
+~!Height (3.6mm)
+~!3D_Model (ICS-40300)
+ICS-40300
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 

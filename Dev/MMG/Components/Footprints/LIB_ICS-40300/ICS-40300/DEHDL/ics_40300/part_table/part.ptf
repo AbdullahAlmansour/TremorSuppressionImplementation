@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'ICS_40300'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "TDK", "ICS-40300" (!) = "", "ICS40300", "Other", "410-ICS-40300", "https://www.mouser.co.uk/ProductDetail/TDK-InvenSense/ICS-40300?qs=u4fy%2FsgLU9P9rH13oISwjw%3D%3D", "MEMS Microphones High SPL Analog Microphone with Extended Low Frequency Response", "https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/ds-ics-40300-00-v1.1.pdf", "3.6 mm"
+END_PART
+
+END.

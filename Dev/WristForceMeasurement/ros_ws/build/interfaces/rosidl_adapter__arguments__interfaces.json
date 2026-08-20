@@ -1,0 +1,8 @@
+{
+  "package_name": "interfaces",
+  "non_idl_tuples": [
+    "/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/interfaces:msg/Emg8ch.msg",
+    "/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/interfaces:msg/ForceAngle.msg",
+    "/Users/abdullah/Documents/ImperialCollegeLondon/SoftExoskeletonForTremorControl/Implementation/WristForceMeasurement/ros_ws/src/interfaces:msg/Mmg8ch.msg"
+  ]
+}

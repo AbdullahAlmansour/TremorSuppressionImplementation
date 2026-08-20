@@ -1,0 +1,8 @@
+{
+  "package_name": "interfaces",
+  "non_idl_tuples": [
+    "/home/abdullah/Desktop/Implementation/ROS_WS/src/interfaces:msg/Emg8ch.msg",
+    "/home/abdullah/Desktop/Implementation/ROS_WS/src/interfaces:msg/ForceAngle.msg",
+    "/home/abdullah/Desktop/Implementation/ROS_WS/src/interfaces:msg/Mmg8ch.msg"
+  ]
+}

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ICS-40300
+D MEMS Microphones High SPL Analog Microphone with Extended Low Frequency Response
+K
+F https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/ds-ics-40300-00-v1.1.pdf
+$ENDCMP
+#
+#End Doc Library
