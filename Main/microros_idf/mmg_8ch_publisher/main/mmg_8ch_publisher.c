@@ -28,6 +28,8 @@
 #endif
 // WiFi header
 #include "esp_wifi.h"
+// Components libraries
+#include "ads1256.h" // Include the header for the ADS1256 library
 
 // Defining macros for error checking: 
 #define RCCHECK(fn) { rcl_ret_t temp_rc = fn; if((temp_rc != RCL_RET_OK)){printf("Failed status on line %d: %d. Aborting.\n",__LINE__,(int)temp_rc);vTaskDelete(NULL);}}
@@ -35,9 +37,12 @@
 
 ////////////////////////////////////////////////////////////////////////////////////////
 // Defining global variables
+// ROS2 Publisher and message structures
 rcl_publisher_t publisher;
 std_msgs__msg__Int32MultiArray msg;
-int32_t sensor_data[8] = {0, 0, 0, 0, 0, 0, 0, 0}; // Array to hold sensor data
+
+// Data variables
+int32_t raw[ADS1256_NUM_CHANNELS];
 
 ////////////////////////////////////////////////////////////////////////////////////////
 // Function declarations
@@ -47,11 +52,13 @@ void micro_ros_task(void * arg);
 ////////////////////////////////////////////////////////////////////////////////////////
 // Main application
 void app_main(void) {
-#if defined(CONFIG_MICRO_ROS_ESP_NETIF_WLAN) || defined(CONFIG_MICRO_ROS_ESP_NETIF_ENET)
-    ESP_ERROR_CHECK(uros_network_interface_initialize()); // Initialize the network interface for micro-ROS communication
-#endif
-
+    #if defined(CONFIG_MICRO_ROS_ESP_NETIF_WLAN) || defined(CONFIG_MICRO_ROS_ESP_NETIF_ENET)
+        ESP_ERROR_CHECK(uros_network_interface_initialize()); // Initialize the network interface for micro-ROS communication
+    #endif
     // esp_wifi_set_ps(WIFI_PS_NONE); // Disable Wi-Fi power save mode to improve performance
+    
+    // Initialise ADS1256
+    ESP_ERROR_CHECK(ads1256_init());
 
     // Pin micro-ROS task to APP_CPU to allow PRO_CPU to deal with Wi-Fi:
     xTaskCreate(micro_ros_task,
@@ -69,19 +76,23 @@ void app_main(void) {
    Timer callback function that is called periodically based on the timer configuration.
    It updates the sensor data and publishes it to the ROS topic.
 */
-void timer_callback(rcl_timer_t * timer, int64_t last_call_time) {
-    (void) last_call_time;
-    if (timer != NULL) {
-        for (int i = 0; i < 8; i++) {
-            // Corrected: accessing the pointer inside the sequence struct
-            msg.data.data[i] = sensor_data[i]; 
-            
-            // Add random number to sensor_data to simulate sensor readings for testing purposes
-            sensor_data[i] += (rand() % 10) - 5; 
-        }
-        // Publish the message
-        RCSOFTCHECK(rcl_publish(&publisher, &msg, NULL)); 
+void timer_callback(rcl_timer_t *timer, int64_t last_call_time)
+{
+    (void)last_call_time;
+
+    if (timer == NULL) {
+        return;
     }
+
+    if (ads1256_read_all(raw) != ESP_OK) {
+        return;
+    }
+
+    memcpy(msg.data.data, raw, sizeof(raw));
+
+    RCSOFTCHECK(
+        rcl_publish(&publisher, &msg, NULL)
+    );
 }
 
 /* 
@@ -112,8 +123,8 @@ void micro_ros_task(void * arg) {
         "mmg_top8ch_data"));
     msg.data.capacity = 8;
     msg.data.size = 8;
-    msg.data.data = sensor_data;
-
+    msg.data.data = (int32_t *)malloc(sizeof(int32_t) * msg.data.capacity);
+    
     // Create a time and executor to handle the timer and publisher callbacks
     // Timer definition
     const unsigned int timer_timeout = 1000; // Timer period in milliseconds
