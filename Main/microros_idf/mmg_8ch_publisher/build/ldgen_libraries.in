@@ -196,5 +196,6 @@ $<TARGET_FILE:idf::perfmon>
 $<TARGET_FILE:idf::rt>
 $<TARGET_FILE:idf::spiffs>
 $<TARGET_FILE:idf::main>
+$<TARGET_FILE:idf::ads1256>
 $<TARGET_FILE:idf::micro_ros_espidf_component>
 $<TARGET_FILE:__idf_esp_eth>

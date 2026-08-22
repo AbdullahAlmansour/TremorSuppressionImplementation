@@ -196,5 +196,6 @@
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/rt/librt.a
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/spiffs/libspiffs.a
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/main/libmain.a
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/libads1256.a
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/micro_ros_espidf_component/libmicro_ros_espidf_component.a
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/esp_eth/libesp_eth.a

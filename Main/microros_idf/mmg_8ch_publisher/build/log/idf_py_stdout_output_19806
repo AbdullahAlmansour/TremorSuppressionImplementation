@@ -1,0 +1,129 @@
+Command: /home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/abdullah/espressif/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/mmg_8ch_publisher.elf /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/bootloader/bootloader.elf -m '/home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/abdullah/espressif/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6340
+load:0x40078000,len:15884
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.0.2-840-g0c1e6bd9653 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Aug 22 2026 15:22:53[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1b1c8h (111048) map[0m
+[0;32mI (128) esp_image: segment 1: paddr=0002b1f0 vaddr=3ffb0000 size=04e28h ( 20008) load[0m
+[0;32mI (136) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=98644h (624196) map[0m
+[0;32mI (360) esp_image: segment 3: paddr=000c866c vaddr=3ffb4e28 size=00560h (  1376) load[0m
+[0;32mI (361) esp_image: segment 4: paddr=000c8bd4 vaddr=40080000 size=1567ch ( 87676) load[0m
+[0;32mI (401) esp_image: segment 5: paddr=000de258 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (412) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (412) boot: Disabling RNG early entropy source...[0m
+[0;32mI (422) cpu_start: Multicore app[0m
+[0;32mI (431) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (431) cpu_start: Pro cpu start user code[0m
+[0;32mI (431) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (433) app_init: Application information:[0m
+[0;32mI (437) app_init: Project name:     mmg_8ch_publisher[0m
+[0;32mI (441) app_init: App version:      45c90d0-dirty[0m
+[0;32mI (446) app_init: Compile time:     Aug 22 2026 15:23:18[0m
+[0;32mI (451) app_init: ELF file SHA256:  9277609b8...[0m
+[0;32mI (455) app_init: ESP-IDF:          v6.0.2-840-g0c1e6bd9653[0m
+[0;32mI (461) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (464) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (468) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (472) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (479) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (484) heap_init: At 3FFBC630 len 000239D0 (142 KiB): DRAM[0m
+[0;32mI (489) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (494) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (500) heap_init: At 4009567C len 0000A984 (42 KiB): IRAM[0m
+[0;33mW (506) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (518) spi_flash: detected chip: generic[0m
+[0;32mI (522) spi_flash: flash io: dio[0m
+[0;33mW (525) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (539) main_task: Started on CPU0[0m
+[0;32mI (539) main_task: Calling app_main()[0m
+[0;32mI (559) wifi_station_netif: ESP_WIFI_MODE_STA[0m
+[0;32mI (579) wifi:wifi driver task: 3ffc4028, prio:23, stack:6656, core=0[0m
+[0;32mI (589) wifi:wifi firmware version: 9889603[0m
+[0;32mI (589) wifi:wifi certification version: v7.0[0m
+[0;32mI (589) wifi:config NVS flash: enabled[0m
+[0;32mI (589) wifi:config nano formatting: disabled[0m
+[0;32mI (599) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (599) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (599) wifi:Init management short buffer num: 32[0m
+[0;32mI (609) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (609) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (619) wifi:Init static rx buffer num: 10[0m
+[0;32mI (619) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (629) wifi_init: rx ba win: 6[0m
+[0;32mI (629) wifi_init: accept mbox: 6[0m
+[0;32mI (629) wifi_init: tcpip mbox: 32[0m
+[0;32mI (629) wifi_init: udp mbox: 6[0m
+[0;32mI (639) wifi_init: tcp mbox: 6[0m
+[0;32mI (639) wifi_init: tcp tx win: 5760[0m
+[0;32mI (639) wifi_init: tcp rx win: 5760[0m
+[0;32mI (649) wifi_init: tcp mss: 1440[0m
+[0;32mI (649) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (649) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (659) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (669) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (759) wifi:mode : sta (b0:cb:d8:e3:4d:30)[0m
+[0;32mI (759) wifi:enable tsf[0m
+[0;32mI (759) wifi_station_netif: wifi_init_sta finished.[0m
+[0;32mI (769) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (819) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (859) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (919) wifi:connected with GL-SFT1200-d80, aid = 1, channel 1, BW20, bssid = 94:83:c4:94:cd:82[0m
+[0;32mI (919) wifi:security: WPA2-PSK, phy: bgn, rssi: -42, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (929) wifi:pm start, type: 1[0m
+
+[0;32mI (929) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (999) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (999) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1959) esp_netif_handlers: sta ip: 192.168.8.245, mask: 255.255.255.0, gw: 192.168.8.1[0m
+[0;32mI (1959) wifi_station_netif: got ip:192.168.8.245[0m
+[0;32mI (1959) wifi_station_netif: connected to ap SSID:GL-SFT1200-d80 password:goodlife[0m
+[0;32mI (1969) wifi:Set ps type: 0, coexist: 0[0m
+
+[0;32mI (1979) main_task: Returned from app_main()[0m
+[0;32mI (2149) wifi:<ba-add>idx:0 (ifx:0, 94:83:c4:94:cd:82), tid:0, ssn:6, winSize:64[0m
+Publishing: [0, -3, -2, 2, -1, 1, 2, 0]
+Publishing: [2, -4, 1, 5, -3, 2, 2, 4]
+Publishing: [-3, -3, -2, 1, -4, 1, -2, 4]
+Publishing: [-5, -6, 1, 2, 0, 3, 0, -1]
+Publishing: [-6, -2, 5, 2, -5, 2, 1, -6]
+Publishing: [-8, -7, 9, -1, -10, -1, -1, -7]
+Publishing: [-9, -7, 10, -4, -14, -4, 0, -8]
+Publishing: [-14, -4, 13, -6, -16, -7, 0, -11]
+Publishing: [-14, -1, 17, -7, -19, -11, 4, -15]
+Publishing: [-14, -2, 16, -10, -23, -12, 4, -14]
+Publishing: [-11, 0, 14, -6, -28, -13, 8, -15]
+Publishing: [-16, -5, 10, -11, -33, -11, 9, -14]
+Publishing: [-17, -4, 5, -13, -37, -10, 4, -12]
+Publishing: [-16, -6, 6, -13, -33, -12, 3, -16]
+Publishing: [-17, -7, 1, -12, -30, -12, 1, -12]
+Publishing: [-14, -9, 0, -17, -33, -15, 5, -11]
+Publishing: [-13, -11, -5, -18, -29, -14, 3, -7]
+Publishing: [-9, -9, -9, -14, -33, -17, 7, -7]
+Publishing: [-11, -5, -14, -10, -34, -20, 6, -9]
+Publishing: [-16, -10, -14, -7, -37, -21, 4, -11]
+Publishing: [-21, -9, -13, -12, -41, -19, 2, -15]
+Publishing: [-19, -7, -17, -17, -46, -17, 0, -19]
+Publishing: [-18, -5, -19, -13, -47, -16, 2, -20]
+Publishing: [-19, -9, -15, -13, -48, -15, 4, -20]
+Publishing: [-16, -5, -18, -15, -53, -16, 0, -16]
+[0;32mI (27529) wifi:<ba-add>idx:1 (ifx:0, 94:83:c4:94:cd:82), tid:7, ssn:4, winSize:64[0m

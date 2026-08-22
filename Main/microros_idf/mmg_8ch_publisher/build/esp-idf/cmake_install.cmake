@@ -724,6 +724,11 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+  include("/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
   include("/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/micro_ros_espidf_component/cmake_install.cmake")
 endif()
 

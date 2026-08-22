@@ -1118,6 +1118,13 @@
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/main/CMakeFiles/install.dir
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/main/CMakeFiles/install/local.dir
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/main/CMakeFiles/install/strip.dir
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/CMakeFiles/__idf_ads1256.dir
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/CMakeFiles/edit_cache.dir
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/CMakeFiles/rebuild_cache.dir
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/CMakeFiles/list_install_components.dir
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/CMakeFiles/install.dir
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/CMakeFiles/install/local.dir
+/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/ads1256/CMakeFiles/install/strip.dir
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/micro_ros_espidf_component/CMakeFiles/__idf_micro_ros_espidf_component.dir
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/micro_ros_espidf_component/CMakeFiles/clean-microros.dir
 /home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build/esp-idf/micro_ros_espidf_component/CMakeFiles/edit_cache.dir
