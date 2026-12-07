@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "mmg_8ch_publisher",
-    "project_version":    "08352dc-dirty",
+    "project_version":    "ae8e7bd-dirty",
     "project_path":       "/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher",
     "idf_path":           "/home/abdullah/espressif/esp-idf",
     "build_dir":          "/home/abdullah/Desktop/Implementation/Main/microros_idf/mmg_8ch_publisher/build",

@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/ems_publisher/ems_publisher.egg-info/PKG-INFO
+writing dependency_links to ../../build/ems_publisher/ems_publisher.egg-info/dependency_links.txt
+writing entry points to ../../build/ems_publisher/ems_publisher.egg-info/entry_points.txt
+writing requirements to ../../build/ems_publisher/ems_publisher.egg-info/requires.txt
+writing top-level names to ../../build/ems_publisher/ems_publisher.egg-info/top_level.txt
+reading manifest file '../../build/ems_publisher/ems_publisher.egg-info/SOURCES.txt'
+writing manifest file '../../build/ems_publisher/ems_publisher.egg-info/SOURCES.txt'
+running build
+running build_py
+copying ems_publisher/ems_publisher.py -> /home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/build/lib/ems_publisher
+running install
+running install_lib
+copying /home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/build/lib/ems_publisher/ems_publisher.py -> /home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages/ems_publisher
+byte-compiling /home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages/ems_publisher/ems_publisher.py to ems_publisher.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages/ems_publisher-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/ems_publisher/ems_publisher.egg-info to /home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages/ems_publisher-0.0.0-py3.12.egg-info
+running install_scripts
+Installing ems_publisher script to /home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/ems_publisher
+writing list of installed files to '/home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/install.log'

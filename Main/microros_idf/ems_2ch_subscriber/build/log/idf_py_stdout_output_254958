@@ -1,0 +1,54 @@
+Command: ninja flash
+[0/2] Re-checking globbed directories...
+[1/5] cd /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build && /home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/abdullah/espressif/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/partition_table/partition-table.bin /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/ems_2ch_subscriber.bin
+ems_2ch_subscriber.bin binary size 0x4a160 bytes. Smallest app partition is 0x100000 bytes. 0xb5ea0 bytes (71%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/bootloader && /home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/abdullah/espressif/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/bootloader/bootloader.bin
+Bootloader binary size 0x6720 bytes. 0x8e0 bytes (8%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] Running utility command for flash
+esptool --chip esp32 -p /dev/ttyUSB0 -b 460800 --before=default-reset --after=hard-reset write-flash --flash-mode dio --flash-freq 40m --flash-size 2MB 0x1000 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 ems_2ch_subscriber.bin
+esptool v5.7.0
+Serial port /dev/ttyUSB0:
+Connecting....
+[1A[2K[1A[2KConnected to ESP32 on /dev/ttyUSB0:
+Chip type:          ESP32-D0WD-V3 (revision v3.1)
+Features:           Wi-Fi, BT, Dual Core + LP Core, 240MHz, Vref calibration in eFuse, Coding Scheme None
+Crystal frequency:  40MHz
+MAC:                b0:cb:d8:e8:e0:a8
+
+Uploading stub flasher...
+Running stub flasher...
+[1A[2K[1A[2KStub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+
+Writing 'bootloader/bootloader.bin' at 0x00001000...
+SHA digest in image updated.
+Flash will be erased from 0x00001000 to 0x00007fff...
+Compressed 26400 bytes to 16756...
+[2KWriting at 0x0000753f [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m  97.8% 16.00kB/16.36kB [0s] [2KWriting at 0x00007720 [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m 100.0% 16.36kB/16.36kB [0s] 
+[1A[2K[1A[2KWrote 26400 bytes (16756 compressed) at 0x00001000 in 0.7 seconds (302.4 kbit/s).
+Verifying written data...
+[1A[2KHash of data verified.
+
+Writing 'partition_table/partition-table.bin' at 0x00008000...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 3072 bytes to 103...
+[2KWriting at 0x00008c00 [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m 100.0% 103B/103B [0s] 
+[1A[2K[1A[2KWrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (625.5 kbit/s).
+Verifying written data...
+[1A[2KHash of data verified.
+
+Writing 'ems_2ch_subscriber.bin' at 0x00010000...
+Flash will be erased from 0x00010000 to 0x0005afff...
+Compressed 303456 bytes to 183482...
+[2KWriting at 0x0001be29 [38;2;249;38;114m━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m   8.9% 16.00kB/179.18kB [0s] [2KWriting at 0x0002403e [38;2;249;38;114m━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━[0m  17.9% 32.00kB/179.18kB [0s] [2KWriting at 0x0002a395 [38;2;249;38;114m━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━[0m  26.8% 48.00kB/179.18kB [1s] [2KWriting at 0x0002fc5f [38;2;249;38;114m━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━━━━━━━[0m  35.7% 64.00kB/179.18kB [1s] [2KWriting at 0x000356db [38;2;249;38;114m━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━[0m  44.6% 80.00kB/179.18kB [1s] [2KWriting at 0x0003adda [38;2;249;38;114m━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━[0m  53.6% 96.00kB/179.18kB [2s] [2KWriting at 0x000409c8 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━[0m  62.5% 112.00kB/179.18kB [2s] [2KWriting at 0x00046525 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━[0m  71.4% 128.00kB/179.18kB [3s] [2KWriting at 0x0004c1b5 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━[0m  80.4% 144.00kB/179.18kB [3s] [2KWriting at 0x000527e1 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━[0m  89.3% 160.00kB/179.18kB [3s] [2KWriting at 0x00058a64 [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m  98.2% 176.00kB/179.18kB [4s] [2KWriting at 0x0005a160 [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m 100.0% 179.18kB/179.18kB [4s] 
+[1A[2K[1A[2KWrote 303456 bytes (183482 compressed) at 0x00010000 in 4.5 seconds (543.9 kbit/s).
+Verifying written data...
+[1A[2KHash of data verified.
+
+Hard resetting via RTS pin...

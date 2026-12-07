@@ -1,0 +1,2 @@
+source /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/bootloader/gdbinit/symbols
+source /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/bootloader/gdbinit/connect

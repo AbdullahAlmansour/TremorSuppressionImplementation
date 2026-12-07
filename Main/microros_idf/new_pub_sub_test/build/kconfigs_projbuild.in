@@ -1,8 +1,0 @@
-source "/home/abdullah/espressif/esp-idf/components/app_update/Kconfig.projbuild"
-source "/home/abdullah/espressif/esp-idf/components/bootloader/Kconfig.projbuild"
-source "/home/abdullah/espressif/esp-idf/components/esp_app_format/Kconfig.projbuild"
-source "/home/abdullah/espressif/esp-idf/components/esp_rom/Kconfig.projbuild"
-source "/home/abdullah/espressif/esp-idf/components/esptool_py/Kconfig.projbuild"
-source "/home/abdullah/espressif/esp-idf/components/partition_table/Kconfig.projbuild"
-source "/home/abdullah/Desktop/Implementation/Main/microros_idf/new_pub_sub_test/main/Kconfig.projbuild"
-source "/home/abdullah/Desktop/Implementation/Main/microros_idf/new_pub_sub_test/components/micro_ros_espidf_component/Kconfig.projbuild"

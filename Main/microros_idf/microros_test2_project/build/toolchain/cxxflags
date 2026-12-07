@@ -1,7 +1,0 @@
--Wno-frame-address
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
-"-specs=/home/abdullah/Desktop/Implementation/Main/microros_idf/microros_test2_project/build/specs/picolibc.specs"
--fno-rtti

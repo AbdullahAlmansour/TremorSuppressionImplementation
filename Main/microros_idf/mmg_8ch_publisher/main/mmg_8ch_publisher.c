@@ -1,21 +1,25 @@
 /* Mechanomyography (MMG) 8-channel publisher using micro-ROS on ESP32
    This code is designed to run on an ESP32 microcontroller and publish 8-channel mechanomyography (MMG) data using the micro-ROS framework. 
-   It initializes a micro-ROS node, creates a publisher for the MMG data, and sets up a timer to periodically publish the data.
+   It initialises a micro-ROS node, creates a best-effort publisher for the MMG data, samples the ADS1256 at 500 Hz on Core 1,
+   and publishes batches of 10 consecutive 8-channel frames (80 int32 values) at 50 Hz over UDP.
    Author: Abdullah Almansour
    Date: 2026-08-15
 */
 ////////////////////////////////////////////////////////////////////////////////////////
-// Including requird headers, libraries, and defining macros
 // Standard headers
 #include <string.h> 
 #include <stdio.h>
 #include <unistd.h> 
-#include <stdlib.h> // Required for rand()
+#include <stdlib.h>
+#include <stdbool.h>
+
 // ESP-IDF headers
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
+#include "freertos/semphr.h"
 #include "esp_log.h"
 #include "esp_system.h"
+
 // micro-ROS headers
 #include <uros_network_interfaces.h>
 #include <rcl/rcl.h>
@@ -24,16 +28,24 @@
 #include <rclc/rclc.h>
 #include <rclc/executor.h> 
 #ifdef CONFIG_MICRO_ROS_ESP_XRCE_DDS_MIDDLEWARE 
-    #include <rmw_microros/rmw_microros.h> // This is true, and hence included
+    #include <rmw_microros/rmw_microros.h>
 #endif
+
 // WiFi header
 #include "esp_wifi.h"
+
 // Components libraries
-#include "ads1256.h" // Include the header for the ADS1256 library
+#include "ads1256.h"
 
 // Defining macros for error checking: 
 #define RCCHECK(fn) { rcl_ret_t temp_rc = fn; if((temp_rc != RCL_RET_OK)){printf("Failed status on line %d: %d. Aborting.\n",__LINE__,(int)temp_rc);vTaskDelete(NULL);}}
 #define RCSOFTCHECK(fn) { rcl_ret_t temp_rc = fn; if((temp_rc != RCL_RET_OK)){printf("Failed status on line %d: %d. Continuing.\n",__LINE__,(int)temp_rc);}}
+
+// Sampling & Batching Configuration
+#define SAMPLE_RATE_HZ       500
+#define SAMPLE_PERIOD_MS     (1000 / SAMPLE_RATE_HZ)   // 2 ms period (requires CONFIG_FREERTOS_HZ = 1000)
+#define SAMPLES_PER_PACKET   10                        // 10 frames/packet -> 50 Hz UDP publish rate
+#define BATCH_LENGTH         (ADS1256_NUM_CHANNELS * SAMPLES_PER_PACKET) // 80 int32_t values per packet
 
 ////////////////////////////////////////////////////////////////////////////////////////
 // Defining global variables
@@ -41,12 +53,15 @@
 rcl_publisher_t publisher;
 std_msgs__msg__Int32MultiArray msg;
 
-// Data variables
-int32_t raw[ADS1256_NUM_CHANNELS];
+// Ping-pong double buffer for lock-free ADC acquisition -> micro-ROS publish handoff
+static int32_t batch_buffers[2][BATCH_LENGTH];
+static volatile uint8_t active_write_buf = 0;
+static volatile uint8_t ready_read_buf = 0;
+static SemaphoreHandle_t batch_ready_sem = NULL;
 
 ////////////////////////////////////////////////////////////////////////////////////////
 // Function declarations
-void timer_callback(rcl_timer_t * timer, int64_t last_call_time);
+void adc_acquisition_task(void * arg);
 void micro_ros_task(void * arg);
 
 ////////////////////////////////////////////////////////////////////////////////////////
@@ -55,103 +70,121 @@ void app_main(void) {
     #if defined(CONFIG_MICRO_ROS_ESP_NETIF_WLAN) || defined(CONFIG_MICRO_ROS_ESP_NETIF_ENET)
         ESP_ERROR_CHECK(uros_network_interface_initialize()); // Initialize the network interface for micro-ROS communication
     #endif
-    // esp_wifi_set_ps(WIFI_PS_NONE); // Disable Wi-Fi power save mode to improve performance
-    
+
+    esp_wifi_set_ps(WIFI_PS_NONE); // Disable Wi-Fi power save mode to prevent UDP latency spikes
+
     // Initialise ADS1256
     ESP_ERROR_CHECK(ads1256_init());
 
-    // Pin micro-ROS task to APP_CPU to allow PRO_CPU to deal with Wi-Fi:
-    xTaskCreate(micro_ros_task,
+    // Create binary semaphore to signal when a 10-sample batch is ready
+    batch_ready_sem = xSemaphoreCreateBinary();
+    configASSERT(batch_ready_sem != NULL);
+
+    // Pin micro-ROS task to APP_CPU (Core 1) to allow PRO_CPU (Core 0) to handle Wi-Fi
+    xTaskCreatePinnedToCore(
+            micro_ros_task,
             "uros_task",
             CONFIG_MICRO_ROS_APP_STACK,
             NULL,
             CONFIG_MICRO_ROS_APP_TASK_PRIO,
-            NULL);
+            NULL,
+            1);
 }
 
 ////////////////////////////////////////////////////////////////////////////////////////
 // Function definitions
 
 /*
-   Timer callback function that is called periodically based on the timer configuration.
-   It updates the sensor data and publishes it to the ROS topic.
+   Deterministic 500 Hz ADC acquisition task pinned to Core 1.
+   Reads all 8 ADS1256 channels every 2 ms and swaps the ping-pong buffer every 10 samples.
 */
-void timer_callback(rcl_timer_t *timer, int64_t last_call_time)
-{
-    (void)last_call_time;
+void adc_acquisition_task(void * arg) {
+    (void)arg;
+    int32_t raw[ADS1256_NUM_CHANNELS];
+    uint32_t sample_idx = 0;
 
-    if (timer == NULL) {
-        return;
+    TickType_t xLastWakeTime = xTaskGetTickCount();
+    const TickType_t xFrequency = pdMS_TO_TICKS(SAMPLE_PERIOD_MS);
+
+    while (1) {
+        if (ads1256_read_all(raw) == ESP_OK) {
+            memcpy(&batch_buffers[active_write_buf][sample_idx * ADS1256_NUM_CHANNELS],
+                   raw,
+                   sizeof(raw));
+            sample_idx++;
+
+            if (sample_idx >= SAMPLES_PER_PACKET) {
+                ready_read_buf = active_write_buf;
+                active_write_buf ^= 1; // Switch to the other buffer
+                sample_idx = 0;
+                xSemaphoreGive(batch_ready_sem);
+            }
+        }
+
+        // Sleep until exact next 2 ms tick boundary
+        vTaskDelayUntil(&xLastWakeTime, xFrequency);
     }
-
-    if (ads1256_read_all(raw) != ESP_OK) {
-        return;
-    }
-
-    memcpy(msg.data.data, raw, sizeof(raw));
-
-    RCSOFTCHECK(
-        rcl_publish(&publisher, &msg, NULL)
-    );
 }
 
 /* 
-   micro_ros_task is the main task that initializes the micro-ROS environment, creates a node, publisher, timer, and executor.
-   It runs an infinite loop to spin the executor and handle incoming events.
+   micro_ros_task initialises the micro-ROS environment, creates the node and best-effort publisher,
+   starts the 500 Hz ADC acquisition task, and publishes each completed batch immediately.
 */
 void micro_ros_task(void * arg) {
-    // Initialise the micro-ROS support structure with default options and allocator.
+    (void)arg;
+
+    // Initialise the micro-ROS support structure with default options and allocator
     rcl_allocator_t allocator = rcl_get_default_allocator();
     rclc_support_t support;
     rcl_init_options_t init_options = rcl_get_zero_initialized_init_options();
+
     RCCHECK(rcl_init_options_init(&init_options, allocator));
     #ifdef CONFIG_MICRO_ROS_ESP_XRCE_DDS_MIDDLEWARE
         rmw_init_options_t* rmw_options = rcl_init_options_get_rmw_init_options(&init_options);
-
-        // Static Agent IP and port can be used instead of autodiscovery.
+        // Static Agent IP and port configured via menuconfig
         RCCHECK(rmw_uros_options_set_udp_address(CONFIG_MICRO_ROS_AGENT_IP, CONFIG_MICRO_ROS_AGENT_PORT, rmw_options));
     #endif
     RCCHECK(rclc_support_init_with_options(&support, 0, NULL, &init_options, &allocator));
 
-    // Create ROS node and publisher for the MMG data, and define the message structure.
+    // Create ROS node and Best-Effort publisher for high-rate MMG data streaming
     rcl_node_t node = rcl_get_zero_initialized_node();
     RCCHECK(rclc_node_init_default(&node, "mmg_top8ch_node", "", &support));
-    RCCHECK(rclc_publisher_init_default(
+    RCCHECK(rclc_publisher_init_best_effort(
         &publisher,
         &node,
         ROSIDL_GET_MSG_TYPE_SUPPORT(std_msgs, msg, Int32MultiArray),
         "mmg_top8ch_data"));
-    msg.data.capacity = 8;
-    msg.data.size = 8;
+
+    // Allocate message payload for 10 frames x 8 channels = 80 int32 values
+    std_msgs__msg__Int32MultiArray__init(&msg);
+    msg.data.capacity = BATCH_LENGTH;
+    msg.data.size = BATCH_LENGTH;
     msg.data.data = (int32_t *)malloc(sizeof(int32_t) * msg.data.capacity);
-    
-    // Create a time and executor to handle the timer and publisher callbacks
-    // Timer definition
-    const unsigned int timer_timeout = 1000; // Timer period in milliseconds
-    rcl_timer_t timer = rcl_get_zero_initialized_timer();
-    RCCHECK(rclc_timer_init_default2(
-        &timer,
-        &support,
-        RCL_MS_TO_NS(timer_timeout),
-        timer_callback,
-        true));
+    configASSERT(msg.data.data != NULL);
 
-    // Executor definition
-    unsigned int rcl_wait_timeout = 1000;   // in ms for the executor to wait for new data before timing out.
-    rclc_executor_t executor = rclc_executor_get_zero_initialized_executor();
-    RCCHECK(rclc_executor_init(&executor, &support.context, 2, &allocator));
-    RCCHECK(rclc_executor_set_timeout(&executor, RCL_MS_TO_NS(rcl_wait_timeout)));
+    // Start the 500 Hz ADC acquisition task at higher priority on Core 1
+    xTaskCreatePinnedToCore(
+            adc_acquisition_task,
+            "adc_500hz_task",
+            4096,
+            NULL,
+            CONFIG_MICRO_ROS_APP_TASK_PRIO + 1,
+            NULL,
+            1);
 
-    // Adding timer to executor.
-    RCCHECK(rclc_executor_add_timer(&executor, &timer));
+    // Wait for each 10-sample batch and publish over UDP
+    while (1) {
+        if (xSemaphoreTake(batch_ready_sem, portMAX_DELAY) == pdTRUE) {
+            memcpy(msg.data.data,
+                   batch_buffers[ready_read_buf],
+                   sizeof(int32_t) * BATCH_LENGTH);
 
-    // Spin executor
-    while(1){
-        rclc_executor_spin_some(&executor, RCL_MS_TO_NS(100));
-        usleep(100000); // Sleep for 100 milliseconds to avoid busy waiting.
+            RCSOFTCHECK(rcl_publish(&publisher, &msg, NULL));
+        }
     }
 
-    // When the task is deleted, clean up resources and finalize the node and publisher.
+    // Cleanup resources when the task exits
+    free(msg.data.data);
     RCCHECK(rcl_publisher_fini(&publisher, &node));
     RCCHECK(rcl_node_fini(&node));
     vTaskDelete(NULL);

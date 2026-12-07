@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/ems_publisher/ems_publisher.egg-info/PKG-INFO
+../../build/ems_publisher/ems_publisher.egg-info/SOURCES.txt
+../../build/ems_publisher/ems_publisher.egg-info/dependency_links.txt
+../../build/ems_publisher/ems_publisher.egg-info/entry_points.txt
+../../build/ems_publisher/ems_publisher.egg-info/requires.txt
+../../build/ems_publisher/ems_publisher.egg-info/top_level.txt
+../../build/ems_publisher/ems_publisher.egg-info/zip-safe
+ems_publisher/__init__.py
+ems_publisher/ems_publisher.py
+resource/ems_publisher
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

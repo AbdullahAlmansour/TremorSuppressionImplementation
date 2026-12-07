@@ -1,0 +1,2 @@
+Command: ninja all
+ninja: error: '/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/libmicroros.a', needed by 'ems_2ch_subscriber.elf', missing and no known rule to make it

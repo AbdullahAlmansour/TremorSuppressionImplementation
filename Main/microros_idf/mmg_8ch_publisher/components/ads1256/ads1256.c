@@ -403,10 +403,14 @@ esp_err_t ads1256_init(void)
     write_register(REG_ADCON, 0x00);
 
 
-    /*
-     * 1000 SPS.
-     */
-    write_register(REG_DRATE, 0xA1);
+    // /*
+    //  * 1000 SPS (0xA1) -> ~0.2–0.3 kHz 8-channel scan (~1.6 ms per sweep)
+    //  * 7500 SPS (0xD0) -> ~1.6–1.9 kHz 8-channel scan (~0.55 ms per sweep)
+    //  * 15000 SPS (0xE0) -> ~2.6–3.1 kHz 8-channel scan (~0.35 ms per sweep)
+    //  * 30000 SPS (0xF0) -> ~5.2–6.1 kHz 8-channel scan (~0.17 ms per sweep)
+    //  */
+    // write_register(REG_DRATE, 0xA1);
+    write_register(REG_DRATE, 0xF0); 
 
 
     /*

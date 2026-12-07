@@ -1,0 +1,2 @@
+[console_scripts]
+live_plotter = mmg_gui.live_mmg_plotter:main

@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/mmg_gui/mmg_gui.egg-info
+writing ../../build/mmg_gui/mmg_gui.egg-info/PKG-INFO
+writing dependency_links to ../../build/mmg_gui/mmg_gui.egg-info/dependency_links.txt
+writing entry points to ../../build/mmg_gui/mmg_gui.egg-info/entry_points.txt
+writing requirements to ../../build/mmg_gui/mmg_gui.egg-info/requires.txt
+writing top-level names to ../../build/mmg_gui/mmg_gui.egg-info/top_level.txt
+writing manifest file '../../build/mmg_gui/mmg_gui.egg-info/SOURCES.txt'
+reading manifest file '../../build/mmg_gui/mmg_gui.egg-info/SOURCES.txt'
+writing manifest file '../../build/mmg_gui/mmg_gui.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/build
+creating /home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/build/lib
+creating /home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/build/lib/mmg_gui
+copying mmg_gui/__init__.py -> /home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/build/lib/mmg_gui
+copying mmg_gui/live_mmg_plotter.py -> /home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/build/lib/mmg_gui
+running install
+running install_lib
+creating /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/lib/python3.12/site-packages/mmg_gui
+copying /home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/build/lib/mmg_gui/__init__.py -> /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/lib/python3.12/site-packages/mmg_gui
+copying /home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/build/lib/mmg_gui/live_mmg_plotter.py -> /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/lib/python3.12/site-packages/mmg_gui
+byte-compiling /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/lib/python3.12/site-packages/mmg_gui/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/lib/python3.12/site-packages/mmg_gui/live_mmg_plotter.py to live_mmg_plotter.cpython-312.pyc
+running install_data
+creating /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/share/ament_index
+creating /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/share/ament_index/resource_index
+creating /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/share/ament_index/resource_index/packages
+copying resource/mmg_gui -> /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/share/ament_index/resource_index/packages
+copying package.xml -> /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/share/mmg_gui
+running install_egg_info
+Copying ../../build/mmg_gui/mmg_gui.egg-info to /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/lib/python3.12/site-packages/mmg_gui-0.0.0-py3.12.egg-info
+running install_scripts
+Installing live_plotter script to /home/abdullah/Desktop/Implementation/Main/ros_ws/install/mmg_gui/lib/mmg_gui
+writing list of installed files to '/home/abdullah/Desktop/Implementation/Main/ros_ws/build/mmg_gui/install.log'

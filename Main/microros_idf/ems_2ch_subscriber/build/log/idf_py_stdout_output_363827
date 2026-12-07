@@ -1,0 +1,16 @@
+Command: ninja all
+[0/2] Re-checking globbed directories...
+[1/6] Performing build step for 'bootloader'
+[1/1] cd /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/bootloader && /home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/abdullah/espressif/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/bootloader/bootloader.bin
+Bootloader binary size 0x6720 bytes. 0x8e0 bytes (8%) free.
+[2/6] No install step for 'bootloader'
+[3/6] Completed 'bootloader'
+[4/6] Linking CXX executable ems_2ch_subscriber.elf
+[5/6] Generating binary image from built executable
+esptool v5.7.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+Generated /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/ems_2ch_subscriber.bin
+[6/6] cd /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build && /home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/abdullah/espressif/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/partition_table/partition-table.bin /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/ems_2ch_subscriber.bin
+ems_2ch_subscriber.bin binary size 0x3b2d0 bytes. Smallest app partition is 0x100000 bytes. 0xc4d30 bytes (77%) free.

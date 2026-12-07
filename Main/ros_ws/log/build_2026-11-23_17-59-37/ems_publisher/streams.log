@@ -1,0 +1,21 @@
+[0.953s] Invoking command in '/home/abdullah/Desktop/Implementation/Main/ros_ws/src/ems_publisher': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ems_publisher build --build-base /home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/build install --record /home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/install.log --install-scripts $base/lib/ems_publisher --single-version-externally-managed install_data
+[1.203s] running egg_info
+[1.225s] writing ../../build/ems_publisher/ems_publisher.egg-info/PKG-INFO
+[1.225s] writing dependency_links to ../../build/ems_publisher/ems_publisher.egg-info/dependency_links.txt
+[1.225s] writing entry points to ../../build/ems_publisher/ems_publisher.egg-info/entry_points.txt
+[1.225s] writing requirements to ../../build/ems_publisher/ems_publisher.egg-info/requires.txt
+[1.225s] writing top-level names to ../../build/ems_publisher/ems_publisher.egg-info/top_level.txt
+[1.277s] reading manifest file '../../build/ems_publisher/ems_publisher.egg-info/SOURCES.txt'
+[1.277s] writing manifest file '../../build/ems_publisher/ems_publisher.egg-info/SOURCES.txt'
+[1.277s] running build
+[1.277s] running build_py
+[1.278s] running install
+[1.284s] running install_lib
+[1.304s] running install_data
+[1.304s] running install_egg_info
+[1.325s] removing '/home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages/ems_publisher-0.0.0-py3.12.egg-info' (and everything under it)
+[1.326s] Copying ../../build/ems_publisher/ems_publisher.egg-info to /home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages/ems_publisher-0.0.0-py3.12.egg-info
+[1.326s] running install_scripts
+[1.477s] Installing ems_publisher script to /home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/ems_publisher
+[1.478s] writing list of installed files to '/home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/install.log'
+[1.510s] Invoked command in '/home/abdullah/Desktop/Implementation/Main/ros_ws/src/ems_publisher' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abdullah/Desktop/Implementation/Main/ros_ws/install/ems_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ems_publisher build --build-base /home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/build install --record /home/abdullah/Desktop/Implementation/Main/ros_ws/build/ems_publisher/install.log --install-scripts $base/lib/ems_publisher --single-version-externally-managed install_data

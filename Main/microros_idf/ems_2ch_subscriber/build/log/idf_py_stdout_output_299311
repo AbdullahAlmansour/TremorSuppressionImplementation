@@ -1,0 +1,223 @@
+Command: cmake -G Ninja -B /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber
+-- Minimal build - OFF
+-- Building ESP-IDF components for target esp32
+NOTE: Skipping optional dependency: espressif/esp_wifi_remote
+NOTE: Skipping optional dependency: espressif/esp_hosted
+NOTE: Processing 1 dependencies:
+NOTE: [1/1] idf (6.0.2)
+NOTE: Skipping optional dependency: espressif/esp_wifi_remote
+NOTE: Skipping optional dependency: espressif/esp_hosted
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- App "ems_2ch_subscriber" version: ae8e7bd-dirty
+-- Setting up mbedtls configuration
+-- Linkage type is PUBLIC
+-- Adding linker script /home/abdullah/espressif/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+--   -> Preprocessing .in script: /home/abdullah/espressif/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+-- Adding linker script /home/abdullah/espressif/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Preprocessing .in script: /home/abdullah/espressif/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Applying ldgen processing: /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/abdullah/espressif/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/abdullah/espressif/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/abdullah/espressif/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/abdullah/espressif/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libc-funcs.ld
+-- Adding linker script /home/abdullah/espressif/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- Using Micro XRCE-DDS middleware
+cd /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/micro_ros_src; \
+unset AMENT_PREFIX_PATH; \
+PATH="/home/abdullah/espressif/esp-idf/components/espcoredump:/home/abdullah/espressif/esp-idf/components/partition_table:/home/abdullah/espressif/esp-idf/components/app_update:/home/abdullah/.espressif/tools/xtensa-esp-elf-gdb/17.1_20260402/xtensa-esp-elf-gdb/bin:/home/abdullah/.espressif/tools/riscv32-esp-elf-gdb/17.1_20260402/riscv32-esp-elf-gdb/bin:/home/abdullah/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin:/home/abdullah/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin:/home/abdullah/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/home/abdullah/.espressif/tools/openocd-esp32/v0.12.0-esp32-20260703/openocd-esp32/bin:/home/abdullah/.espressif/python_env/idf6.0_py3.12_env/bin:/home/abdullah/espressif/esp-idf/tools::/home/abdullah/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin"; \
+. ../micro_ros_dev/install/local_setup.sh; \
+colcon build \
+	--merge-install \
+	--packages-ignore-regex=.*_cpp \
+	--metas /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/colcon.meta  \
+	--cmake-args \
+	"--no-warn-unused-cli" \
+	-DCMAKE_POSITION_INDEPENDENT_CODE:BOOL=OFF \
+	-DTHIRDPARTY=ON \
+	-DBUILD_SHARED_LIBS=OFF \
+	-DBUILD_TESTING=OFF \
+	-DCMAKE_BUILD_TYPE=Release \
+	-DCMAKE_TOOLCHAIN_FILE=/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/esp32_toolchain.cmake \
+	-DCMAKE_VERBOSE_MAKEFILE=OFF \
+        -DIDF_INCLUDES='-I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/include_override -I/home/abdullah/espressif/esp-idf/components/xtensa/esp32/include -I/home/abdullah/espressif/esp-idf/components/xtensa/include -I/home/abdullah/espressif/esp-idf/components/xtensa/deprecated_include -I/home/abdullah/espressif/esp-idf/components/esp_stdio/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_dma/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_gpspi/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_gpspi/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_clock/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_clock/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_mspi/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_mspi/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_blockdev/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_security/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_security/include -I/home/abdullah/espressif/esp-idf/components/esp_app_format/include -I/home/abdullah/espressif/esp-idf/components/esp_bootloader_format/include -I/home/abdullah/espressif/esp-idf/components/app_update/include -I/home/abdullah/espressif/esp-idf/components/esp_partition/include -I/home/abdullah/espressif/esp-idf/components/efuse/include -I/home/abdullah/espressif/esp-idf/components/efuse/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_security/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_gpio/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_uart/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_uart/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_pm/include -I/home/abdullah/espressif/esp-idf/components/esp_mm/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_dma/include -I/home/abdullah/espressif/esp-idf/components/mbedtls/port/include -I/home/abdullah/espressif/esp-idf/components/mbedtls/mbedtls/include -I/home/abdullah/espressif/esp-idf/components/mbedtls/mbedtls/library -I/home/abdullah/espressif/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/core -I/home/abdullah/espressif/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/builtin/src/ -I/home/abdullah/espressif/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/extras -I/home/abdullah/espressif/esp-idf/components/mbedtls/esp_crt_bundle/include -I/home/abdullah/espressif/esp-idf/components/mbedtls//home/abdullah/espressif/esp-idf/components/mbedtls/port/psa_driver/include -I/home/abdullah/espressif/esp-idf/components/mbedtls//home/abdullah/espressif/esp-idf/components/mbedtls/port/psa_crypto_storage/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_timg/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_timg/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_wdt/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_wdt/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_i2s/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_i2s/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_ana_conv/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_ana_conv/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_rtc_timer/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_rtc_timer/esp32/include -I/home/abdullah/espressif/esp-idf/components/bootloader_support/include -I/home/abdullah/espressif/esp-idf/components/bootloader_support/bootloader_flash/include -I/home/abdullah/espressif/esp-idf/components/spi_flash/include -I/home/abdullah/espressif/esp-idf/components/esp_usb_cdc_rom_console/include -I/home/abdullah/espressif/esp-idf/components/esp_system/include -I/home/abdullah/espressif/esp-idf/components/esp_common/include -I/home/abdullah/espressif/esp-idf/components/esp_rom/include -I/home/abdullah/espressif/esp-idf/components/esp_rom/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_rom/esp32/include/esp32 -I/home/abdullah/espressif/esp-idf/components/esp_rom/esp32 -I/home/abdullah/espressif/esp-idf/components/hal/platform_port/include -I/home/abdullah/espressif/esp-idf/components/hal/esp32/include -I/home/abdullah/espressif/esp-idf/components/hal/include -I/home/abdullah/espressif/esp-idf/components/log/include -I/home/abdullah/espressif/esp-idf/components/heap/include -I/home/abdullah/espressif/esp-idf/components/heap/tlsf -I/home/abdullah/espressif/esp-idf/components/soc/include -I/home/abdullah/espressif/esp-idf/components/soc/esp32 -I/home/abdullah/espressif/esp-idf/components/soc/esp32/include -I/home/abdullah/espressif/esp-idf/components/soc/esp32/register -I/home/abdullah/espressif/esp-idf/components/esp_hal_gpio/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_gpio/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_usb/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_pmu/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_pmu/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_touch_sens/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_touch_sens/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/include/soc -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/ldo/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/debug_probe/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/etm/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/mspi_timing_tuning/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/power_supply/include -I/home/abdullah/espressif/esp-idf/components/esp_hw_support/modem/include -I/home/abdullah/espressif/esp-idf/components/freertos/config/include -I/home/abdullah/espressif/esp-idf/components/freertos/config/include/freertos -I/home/abdullah/espressif/esp-idf/components/freertos/config/xtensa/include -I/home/abdullah/espressif/esp-idf/components/freertos/FreeRTOS-Kernel/include -I/home/abdullah/espressif/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include -I/home/abdullah/espressif/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos -I/home/abdullah/espressif/esp-idf/components/freertos/esp_additions/include -I/home/abdullah/espressif/esp-idf/components/esp_libc/platform_include -I/home/abdullah/espressif/esp-idf/components/pthread/include -I/home/abdullah/espressif/esp-idf/components/esp_timer/include -I/home/abdullah/espressif/esp-idf/components/esp_ringbuf/include -I/home/abdullah/espressif/esp-idf/components/esp_psram/include -I/home/abdullah/espressif/esp-idf/components/esp_psram/device/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_uart/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_gptimer/include -I/home/abdullah/espressif/esp-idf/components/app_trace/include -I/home/abdullah/espressif/esp-idf/components/esp_event/include -I/home/abdullah/espressif/esp-idf/components/nvs_sec_provider/include -I/home/abdullah/espressif/esp-idf/components/nvs_flash/include -I/home/abdullah/espressif/esp-idf/components/esp_phy/include -I/home/abdullah/espressif/esp-idf/components/esp_phy/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_usb_serial_jtag/include -I/home/abdullah/espressif/esp-idf/components/vfs/include -I/home/abdullah/espressif/esp-idf/components/lwip/include -I/home/abdullah/espressif/esp-idf/components/lwip/include/apps -I/home/abdullah/espressif/esp-idf/components/lwip/lwip/src/include -I/home/abdullah/espressif/esp-idf/components/lwip/port/include -I/home/abdullah/espressif/esp-idf/components/lwip/port/freertos/include/ -I/home/abdullah/espressif/esp-idf/components/lwip/port/esp32xx/include -I/home/abdullah/espressif/esp-idf/components/lwip/port/esp32xx/include/arch -I/home/abdullah/espressif/esp-idf/components/lwip/port/esp32xx/include/sys -I/home/abdullah/espressif/esp-idf/components/esp_netif/include -I/home/abdullah/espressif/esp-idf/components/wpa_supplicant/include -I/home/abdullah/espressif/esp-idf/components/wpa_supplicant/port/include -I/home/abdullah/espressif/esp-idf/components/wpa_supplicant/esp_supplicant/include -I/home/abdullah/espressif/esp-idf/components/esp_coex/include -I/home/abdullah/espressif/esp-idf/components/esp_wifi/include -I/home/abdullah/espressif/esp-idf/components/esp_wifi/include/local -I/home/abdullah/espressif/esp-idf/components/esp_wifi/wifi_apps/include -I/home/abdullah/espressif/esp-idf/components/esp_wifi/wifi_apps/nan_app/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_spi/include -I/home/abdullah/espressif/esp-idf/components/esp_gdbstub/include -I/home/abdullah/espressif/esp-idf/components/unity/include -I/home/abdullah/espressif/esp-idf/components/unity/unity/src -I/home/abdullah/espressif/esp-idf/components/cmock/CMock/src -I/home/abdullah/espressif/esp-idf/components/console//home/abdullah/espressif/esp-idf/components/console -I/home/abdullah/espressif/esp-idf/components/esp_hal_i2c/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_i2c/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_twai/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_twai/esp32/include -I/home/abdullah/espressif/esp-idf/components/driver/i2c/include -I/home/abdullah/espressif/esp-idf/components/driver/touch_sensor/include -I/home/abdullah/espressif/esp-idf/components/driver/twai/include -I/home/abdullah/espressif/esp-idf/components/driver/touch_sensor/esp32/include -I/home/abdullah/espressif/esp-idf/components/http_parser/. -I/home/abdullah/espressif/esp-idf/components/esp-tls//home/abdullah/espressif/esp-idf/components/esp-tls -I/home/abdullah/espressif/esp-idf/components/esp-tls/esp-tls-crypto -I/home/abdullah/espressif/esp-idf/components/esp_driver_i2s/include -I/home/abdullah/espressif/esp-idf/components/esp_adc/include -I/home/abdullah/espressif/esp-idf/components/esp_adc/interface -I/home/abdullah/espressif/esp-idf/components/esp_adc/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_blockdev_util/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_ana_cmpr/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_ana_cmpr/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_bitscrambler/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_cam/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_isp/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_cam/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_cam/interface -I/home/abdullah/espressif/esp-idf/components/esp_driver_dac/./include -I/home/abdullah/espressif/esp-idf/components/esp_driver_i2c/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_i3c/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_jpeg/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_jpeg/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_ledc/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_ledc/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_ledc/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_mcpwm/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_mcpwm/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_mcpwm/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_parlio/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_parlio/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_pcnt/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_pcnt/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_pcnt/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_ppa/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_ppa/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_rmt/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_rmt/esp32/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_rmt/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_sd/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_sd/esp32/include -I/home/abdullah/espressif/esp-idf/components/sdmmc/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_sd_intf/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_sdio/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_sdm/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_sdmmc/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_sdmmc/legacy/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_sdspi/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_touch_sens/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_touch_sens/hw_ver1/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_tsens/include -I/home/abdullah/espressif/esp-idf/components/esp_driver_twai/include -I/home/abdullah/espressif/esp-idf/components/esp_eth/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_ieee802154/include -I/home/abdullah/espressif/esp-idf/components/esp_hal_lcd/include -I/home/abdullah/espressif/esp-idf/components/esp_hid/include -I/home/abdullah/espressif/esp-idf/components/tcp_transport/include -I/home/abdullah/espressif/esp-idf/components/esp_http_client/include -I/home/abdullah/espressif/esp-idf/components/esp_http_server/include -I/home/abdullah/espressif/esp-idf/components/esp_https_ota/include -I/home/abdullah/espressif/esp-idf/components/esp_https_server/include -I/home/abdullah/espressif/esp-idf/components/esp_lcd/include -I/home/abdullah/espressif/esp-idf/components/esp_lcd/interface -I/home/abdullah/espressif/esp-idf/components/protobuf-c/protobuf-c -I/home/abdullah/espressif/esp-idf/components/protocomm/include/common -I/home/abdullah/espressif/esp-idf/components/protocomm/include/security -I/home/abdullah/espressif/esp-idf/components/protocomm/include/transports -I/home/abdullah/espressif/esp-idf/components/protocomm/include/crypto/srp6a -I/home/abdullah/espressif/esp-idf/components/protocomm/proto-c -I/home/abdullah/espressif/esp-idf/components/esp_local_ctrl/include -I/home/abdullah/espressif/esp-idf/components/esp_trace/include -I/home/abdullah/espressif/esp-idf/components/wear_levelling/include -I/home/abdullah/espressif/esp-idf/components/fatfs/diskio -I/home/abdullah/espressif/esp-idf/components/fatfs/src -I/home/abdullah/espressif/esp-idf/components/fatfs/vfs -I/home/abdullah/espressif/esp-idf/components/idf_test/include -I/home/abdullah/espressif/esp-idf/components/idf_test/include/esp32 -I/home/abdullah/espressif/esp-idf/components/ieee802154/include -I/home/abdullah/espressif/esp-idf/components/perfmon/include -I/home/abdullah/espressif/esp-idf/components/rt/include -I/home/abdullah/espressif/esp-idf/components/spiffs/include -I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/network_interfaces -I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/ems_manipulator/include -I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/esp32_serial_transport/. -I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/esp32_serial_transport/include -I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/ros_subscriber/include -I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/wifi_config/include -I/home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/main/.' \
+	-DCMAKE_C_STANDARD=17 \
+	-DUCLIENT_C_STANDARD=17;
+Starting >>> rcutils
+Starting >>> rosidl_cli
+Starting >>> rosidl_typesupport_interface
+Starting >>> microcdr
+Starting >>> test_interface_files
+Starting >>> rmw_implementation_cmake
+Starting >>> tracetools
+Starting >>> tracetools_trace
+Finished <<< test_interface_files [1.63s]
+Starting >>> tracetools_read
+Finished <<< rosidl_typesupport_interface [2.37s]
+Finished <<< rmw_implementation_cmake [2.43s]
+Finished <<< tracetools [3.06s]
+Finished <<< tracetools_trace [4.57s]
+Starting >>> tracetools_launch
+Starting >>> ros2trace
+Finished <<< rosidl_cli [4.71s]
+Starting >>> rosidl_adapter
+Finished <<< tracetools_read [4.03s]
+Finished <<< microcdr [5.71s]
+Starting >>> microxrcedds_client
+Finished <<< rcutils [5.88s]
+Starting >>> rosidl_runtime_c
+Starting >>> rcl_logging_interface
+Finished <<< ros2trace [4.64s]
+Finished <<< rosidl_adapter [5.47s]
+Starting >>> rosidl_parser
+Finished <<< tracetools_launch [5.70s]
+Starting >>> test_tracetools_launch
+Starting >>> tracetools_test
+Finished <<< rcl_logging_interface [4.60s]
+Starting >>> rcl_logging_noop
+Finished <<< microxrcedds_client [5.95s]
+Finished <<< rosidl_runtime_c [5.94s]
+Starting >>> rosidl_dynamic_typesupport
+Finished <<< rosidl_parser [3.24s]
+Starting >>> rosidl_pycommon
+Starting >>> rosidl_generator_type_description
+Finished <<< tracetools_test [3.95s]
+Finished <<< test_tracetools_launch [4.05s]
+Starting >>> test_ros2trace
+Finished <<< rcl_logging_noop [4.98s]
+Finished <<< rosidl_pycommon [3.31s]
+Starting >>> rosidl_cmake
+Finished <<< rosidl_dynamic_typesupport [5.41s]
+Starting >>> rmw
+Finished <<< test_ros2trace [3.34s]
+Finished <<< rosidl_generator_type_description [4.67s]
+Finished <<< rosidl_cmake [2.55s]
+Starting >>> rosidl_generator_c
+Finished <<< rmw [2.69s]
+Finished <<< rosidl_generator_c [2.23s]
+Starting >>> rosidl_typesupport_introspection_c
+Starting >>> rosidl_typesupport_microxrcedds_c
+Finished <<< rosidl_typesupport_microxrcedds_c [2.38s]
+Finished <<< rosidl_typesupport_introspection_c [2.47s]
+Starting >>> rosidl_typesupport_c
+Starting >>> micro_ros_utilities
+Finished <<< rosidl_typesupport_c [2.96s]
+Starting >>> rosidl_core_generators
+Starting >>> rosidl_core_runtime
+Finished <<< micro_ros_utilities [3.56s]
+Finished <<< rosidl_core_runtime [1.14s]
+Finished <<< rosidl_core_generators [1.23s]
+Starting >>> builtin_interfaces
+Starting >>> unique_identifier_msgs
+Finished <<< unique_identifier_msgs [5.47s]
+Finished <<< builtin_interfaces [6.25s]
+Starting >>> service_msgs
+Finished <<< service_msgs [4.76s]
+Starting >>> action_msgs
+Starting >>> type_description_interfaces
+Starting >>> rosidl_typesupport_introspection_tests
+Finished <<< rosidl_typesupport_introspection_tests [1.97s]
+Finished <<< action_msgs [9.29s]
+Starting >>> rosidl_default_generators
+Starting >>> rosidl_default_runtime
+Finished <<< rosidl_default_runtime [1.94s]
+Finished <<< rosidl_default_generators [2.12s]
+Starting >>> std_msgs
+Starting >>> micro_ros_msgs
+Starting >>> rcl_interfaces
+Starting >>> test_msgs
+Starting >>> example_interfaces
+Starting >>> lifecycle_msgs
+Starting >>> std_srvs
+Finished <<< type_description_interfaces [18.8s]
+Starting >>> rosidl_generator_tests
+Finished <<< rosidl_generator_tests [4.66s]
+Starting >>> statistics_msgs
+Finished <<< micro_ros_msgs [15.4s]
+Starting >>> rmw_microxrcedds
+Finished <<< std_srvs [18.7s]
+Finished <<< rmw_microxrcedds [7.69s]
+Starting >>> rmw_implementation
+Starting >>> rosidl_typesupport_microxrcedds_test_msg
+Finished <<< rmw_implementation [5.45s]
+Starting >>> rosidl_typesupport_tests
+Finished <<< rosidl_typesupport_microxrcedds_test_msg [5.89s]
+Starting >>> rosidl_typesupport_microxrcedds_c_tests
+Finished <<< statistics_msgs [20.5s]
+Finished <<< rosidl_typesupport_microxrcedds_c_tests [4.94s]
+Finished <<< lifecycle_msgs [35.0s]
+Finished <<< rosidl_typesupport_tests [7.73s]
+Finished <<< std_msgs [56.1s]
+Starting >>> geometry_msgs
+Starting >>> actionlib_msgs
+Finished <<< rcl_interfaces [1min 7s]
+Starting >>> composition_interfaces
+Starting >>> rosgraph_msgs
+Finished <<< example_interfaces [1min 8s]
+Finished <<< actionlib_msgs [20.4s]
+Finished <<< test_msgs [1min 21s]
+Starting >>> rcl
+Starting >>> test_rmw_implementation
+Finished <<< test_rmw_implementation [4.78s]
+Finished <<< composition_interfaces [18.7s]
+Finished <<< rcl [7.87s]
+Starting >>> rcl_action
+Starting >>> rcl_lifecycle
+Finished <<< rosgraph_msgs [28.1s]
+Finished <<< rcl_lifecycle [8.79s]
+Finished <<< rcl_action [9.04s]
+Starting >>> rclc
+Finished <<< geometry_msgs [47.7s]
+Starting >>> sensor_msgs
+Starting >>> diagnostic_msgs
+Starting >>> nav_msgs
+Starting >>> shape_msgs
+Starting >>> trajectory_msgs
+Finished <<< rclc [6.31s]
+Starting >>> rclc_lifecycle
+Starting >>> rclc_parameter
+Finished <<< rclc_lifecycle [5.39s]
+Finished <<< rclc_parameter [6.14s]
+Finished <<< shape_msgs [16.3s]
+Finished <<< trajectory_msgs [17.0s]
+Finished <<< diagnostic_msgs [17.8s]
+Finished <<< nav_msgs [26.4s]
+Finished <<< sensor_msgs [44.7s]
+Starting >>> stereo_msgs
+Starting >>> visualization_msgs
+Starting >>> sensor_msgs_py
+Finished <<< sensor_msgs_py [2.89s]
+Finished <<< stereo_msgs [6.64s]
+Finished <<< visualization_msgs [18.7s]
+Starting >>> common_interfaces
+Finished <<< common_interfaces [0.99s]
+
+Summary: 74 packages finished [3min 39s]
+  36 packages had stderr output: action_msgs actionlib_msgs builtin_interfaces composition_interfaces diagnostic_msgs example_interfaces geometry_msgs lifecycle_msgs micro_ros_msgs micro_ros_utilities microxrcedds_client nav_msgs rcl rcl_action rcl_interfaces rcl_lifecycle rclc rclc_parameter rcutils rmw_microxrcedds rosgraph_msgs rosidl_dynamic_typesupport rosidl_runtime_c sensor_msgs sensor_msgs_py service_msgs shape_msgs statistics_msgs std_msgs std_srvs stereo_msgs test_msgs trajectory_msgs type_description_interfaces unique_identifier_msgs visualization_msgs
+mkdir -p /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/micro_ros_src/libmicroros; cd /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/micro_ros_src/libmicroros; \
+for file in $(find /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/micro_ros_src/install/lib/ -name '*.a'); do \
+	folder=$(echo $file | sed -E "s/(.+)\/(.+).a/\2/"); \
+	mkdir -p $folder; cd $folder; /home/abdullah/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-ar x $file; \
+	for f in *; do \
+		mv $f ../$folder-$f; \
+	done; \
+	cd ..; rm -rf $folder; \
+done ; \
+/home/abdullah/.espressif/tools/xtensa-esp-elf/esp-15.2.0_20251204/xtensa-esp-elf/bin/xtensa-esp32-elf-ar rc -s libmicroros.a *.obj; cp libmicroros.a /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component; \
+cd ..; rm -rf libmicroros; \
+cp -R /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/micro_ros_src/install/include /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component/include;
+-- Component idf::esp_trace will be linked with -Wl,--whole-archive
+-- Components: app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse ems_manipulator esp-tls esp32_serial_transport esp_adc esp_app_format esp_blockdev esp_blockdev_util esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_dac esp_driver_dma esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_i3c esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sd_intf esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hal_ana_cmpr esp_hal_ana_conv esp_hal_cam esp_hal_clock esp_hal_dma esp_hal_gpio esp_hal_gpspi esp_hal_i2c esp_hal_i2s esp_hal_ieee802154 esp_hal_jpeg esp_hal_lcd esp_hal_ledc esp_hal_mcpwm esp_hal_mspi esp_hal_parlio esp_hal_pcnt esp_hal_pmu esp_hal_ppa esp_hal_rmt esp_hal_rtc_timer esp_hal_sd esp_hal_security esp_hal_timg esp_hal_touch_sens esp_hal_twai esp_hal_uart esp_hal_usb esp_hal_wdt esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_libc esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_stdio esp_system esp_timer esp_trace esp_usb_cdc_rom_console esp_wifi espcoredump esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 log lwip main mbedtls micro_ros_espidf_component nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread ros_subscriber rt sdmmc soc spi_flash spiffs tcp_transport ulp unity vfs wear_levelling wifi_config wpa_supplicant xtensa
+-- Component paths: /home/abdullah/espressif/esp-idf/components/app_trace /home/abdullah/espressif/esp-idf/components/app_update /home/abdullah/espressif/esp-idf/components/bootloader /home/abdullah/espressif/esp-idf/components/bootloader_support /home/abdullah/espressif/esp-idf/components/bt /home/abdullah/espressif/esp-idf/components/cmock /home/abdullah/espressif/esp-idf/components/console /home/abdullah/espressif/esp-idf/components/cxx /home/abdullah/espressif/esp-idf/components/driver /home/abdullah/espressif/esp-idf/components/efuse /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/ems_manipulator /home/abdullah/espressif/esp-idf/components/esp-tls /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/esp32_serial_transport /home/abdullah/espressif/esp-idf/components/esp_adc /home/abdullah/espressif/esp-idf/components/esp_app_format /home/abdullah/espressif/esp-idf/components/esp_blockdev /home/abdullah/espressif/esp-idf/components/esp_blockdev_util /home/abdullah/espressif/esp-idf/components/esp_bootloader_format /home/abdullah/espressif/esp-idf/components/esp_coex /home/abdullah/espressif/esp-idf/components/esp_common /home/abdullah/espressif/esp-idf/components/esp_driver_ana_cmpr /home/abdullah/espressif/esp-idf/components/esp_driver_bitscrambler /home/abdullah/espressif/esp-idf/components/esp_driver_cam /home/abdullah/espressif/esp-idf/components/esp_driver_dac /home/abdullah/espressif/esp-idf/components/esp_driver_dma /home/abdullah/espressif/esp-idf/components/esp_driver_gpio /home/abdullah/espressif/esp-idf/components/esp_driver_gptimer /home/abdullah/espressif/esp-idf/components/esp_driver_i2c /home/abdullah/espressif/esp-idf/components/esp_driver_i2s /home/abdullah/espressif/esp-idf/components/esp_driver_i3c /home/abdullah/espressif/esp-idf/components/esp_driver_isp /home/abdullah/espressif/esp-idf/components/esp_driver_jpeg /home/abdullah/espressif/esp-idf/components/esp_driver_ledc /home/abdullah/espressif/esp-idf/components/esp_driver_mcpwm /home/abdullah/espressif/esp-idf/components/esp_driver_parlio /home/abdullah/espressif/esp-idf/components/esp_driver_pcnt /home/abdullah/espressif/esp-idf/components/esp_driver_ppa /home/abdullah/espressif/esp-idf/components/esp_driver_rmt /home/abdullah/espressif/esp-idf/components/esp_driver_sd_intf /home/abdullah/espressif/esp-idf/components/esp_driver_sdio /home/abdullah/espressif/esp-idf/components/esp_driver_sdm /home/abdullah/espressif/esp-idf/components/esp_driver_sdmmc /home/abdullah/espressif/esp-idf/components/esp_driver_sdspi /home/abdullah/espressif/esp-idf/components/esp_driver_spi /home/abdullah/espressif/esp-idf/components/esp_driver_touch_sens /home/abdullah/espressif/esp-idf/components/esp_driver_tsens /home/abdullah/espressif/esp-idf/components/esp_driver_twai /home/abdullah/espressif/esp-idf/components/esp_driver_uart /home/abdullah/espressif/esp-idf/components/esp_driver_usb_serial_jtag /home/abdullah/espressif/esp-idf/components/esp_eth /home/abdullah/espressif/esp-idf/components/esp_event /home/abdullah/espressif/esp-idf/components/esp_gdbstub /home/abdullah/espressif/esp-idf/components/esp_hal_ana_cmpr /home/abdullah/espressif/esp-idf/components/esp_hal_ana_conv /home/abdullah/espressif/esp-idf/components/esp_hal_cam /home/abdullah/espressif/esp-idf/components/esp_hal_clock /home/abdullah/espressif/esp-idf/components/esp_hal_dma /home/abdullah/espressif/esp-idf/components/esp_hal_gpio /home/abdullah/espressif/esp-idf/components/esp_hal_gpspi /home/abdullah/espressif/esp-idf/components/esp_hal_i2c /home/abdullah/espressif/esp-idf/components/esp_hal_i2s /home/abdullah/espressif/esp-idf/components/esp_hal_ieee802154 /home/abdullah/espressif/esp-idf/components/esp_hal_jpeg /home/abdullah/espressif/esp-idf/components/esp_hal_lcd /home/abdullah/espressif/esp-idf/components/esp_hal_ledc /home/abdullah/espressif/esp-idf/components/esp_hal_mcpwm /home/abdullah/espressif/esp-idf/components/esp_hal_mspi /home/abdullah/espressif/esp-idf/components/esp_hal_parlio /home/abdullah/espressif/esp-idf/components/esp_hal_pcnt /home/abdullah/espressif/esp-idf/components/esp_hal_pmu /home/abdullah/espressif/esp-idf/components/esp_hal_ppa /home/abdullah/espressif/esp-idf/components/esp_hal_rmt /home/abdullah/espressif/esp-idf/components/esp_hal_rtc_timer /home/abdullah/espressif/esp-idf/components/esp_hal_sd /home/abdullah/espressif/esp-idf/components/esp_hal_security /home/abdullah/espressif/esp-idf/components/esp_hal_timg /home/abdullah/espressif/esp-idf/components/esp_hal_touch_sens /home/abdullah/espressif/esp-idf/components/esp_hal_twai /home/abdullah/espressif/esp-idf/components/esp_hal_uart /home/abdullah/espressif/esp-idf/components/esp_hal_usb /home/abdullah/espressif/esp-idf/components/esp_hal_wdt /home/abdullah/espressif/esp-idf/components/esp_hid /home/abdullah/espressif/esp-idf/components/esp_http_client /home/abdullah/espressif/esp-idf/components/esp_http_server /home/abdullah/espressif/esp-idf/components/esp_https_ota /home/abdullah/espressif/esp-idf/components/esp_https_server /home/abdullah/espressif/esp-idf/components/esp_hw_support /home/abdullah/espressif/esp-idf/components/esp_lcd /home/abdullah/espressif/esp-idf/components/esp_libc /home/abdullah/espressif/esp-idf/components/esp_local_ctrl /home/abdullah/espressif/esp-idf/components/esp_mm /home/abdullah/espressif/esp-idf/components/esp_netif /home/abdullah/espressif/esp-idf/components/esp_netif_stack /home/abdullah/espressif/esp-idf/components/esp_partition /home/abdullah/espressif/esp-idf/components/esp_phy /home/abdullah/espressif/esp-idf/components/esp_pm /home/abdullah/espressif/esp-idf/components/esp_psram /home/abdullah/espressif/esp-idf/components/esp_ringbuf /home/abdullah/espressif/esp-idf/components/esp_rom /home/abdullah/espressif/esp-idf/components/esp_security /home/abdullah/espressif/esp-idf/components/esp_stdio /home/abdullah/espressif/esp-idf/components/esp_system /home/abdullah/espressif/esp-idf/components/esp_timer /home/abdullah/espressif/esp-idf/components/esp_trace /home/abdullah/espressif/esp-idf/components/esp_usb_cdc_rom_console /home/abdullah/espressif/esp-idf/components/esp_wifi /home/abdullah/espressif/esp-idf/components/espcoredump /home/abdullah/espressif/esp-idf/components/esptool_py /home/abdullah/espressif/esp-idf/components/fatfs /home/abdullah/espressif/esp-idf/components/freertos /home/abdullah/espressif/esp-idf/components/hal /home/abdullah/espressif/esp-idf/components/heap /home/abdullah/espressif/esp-idf/components/http_parser /home/abdullah/espressif/esp-idf/components/idf_test /home/abdullah/espressif/esp-idf/components/ieee802154 /home/abdullah/espressif/esp-idf/components/log /home/abdullah/espressif/esp-idf/components/lwip /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/main /home/abdullah/espressif/esp-idf/components/mbedtls /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/micro_ros_espidf_component /home/abdullah/espressif/esp-idf/components/nvs_flash /home/abdullah/espressif/esp-idf/components/nvs_sec_provider /home/abdullah/espressif/esp-idf/components/openthread /home/abdullah/espressif/esp-idf/components/partition_table /home/abdullah/espressif/esp-idf/components/perfmon /home/abdullah/espressif/esp-idf/components/protobuf-c /home/abdullah/espressif/esp-idf/components/protocomm /home/abdullah/espressif/esp-idf/components/pthread /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/ros_subscriber /home/abdullah/espressif/esp-idf/components/rt /home/abdullah/espressif/esp-idf/components/sdmmc /home/abdullah/espressif/esp-idf/components/soc /home/abdullah/espressif/esp-idf/components/spi_flash /home/abdullah/espressif/esp-idf/components/spiffs /home/abdullah/espressif/esp-idf/components/tcp_transport /home/abdullah/espressif/esp-idf/components/ulp /home/abdullah/espressif/esp-idf/components/unity /home/abdullah/espressif/esp-idf/components/vfs /home/abdullah/espressif/esp-idf/components/wear_levelling /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/components/wifi_config /home/abdullah/espressif/esp-idf/components/wpa_supplicant /home/abdullah/espressif/esp-idf/components/xtensa
+-- Configuring done (233.9s)
+-- Generating done (0.9s)
+-- Build files have been written to: /home/abdullah/Desktop/Implementation/Main/microros_idf/ems_2ch_subscriber/build
