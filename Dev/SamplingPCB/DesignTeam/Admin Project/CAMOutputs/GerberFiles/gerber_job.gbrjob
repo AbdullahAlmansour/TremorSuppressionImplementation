@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2026-11-09T13:18:18Z",
+        "GenerationSoftware": {
+            "Application": "Fusion Electronics",
+            "Vendor": "Autodesk",
+            "Version": "9.7.0"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.6608,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "ads131m08_built_prototype v12"
+        },
+        "Owner": "Abdullah Almansour <abdullah.almansour@aasu.edu.kw>",
+        "Size": {
+            "X": 48.89,
+            "Y": 30
+        }
+    }
+}
